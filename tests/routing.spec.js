@@ -131,3 +131,35 @@ test("static index survives a failed application module", async ({ page }) => {
   await page.getByRole("link", { name: "Light House", exact: true }).click();
   await expect(page.locator("#staticSummary h1")).toHaveText("Light House");
 });
+
+test("Nomanova links bypass stale unversioned project data", async ({
+  page,
+}) => {
+  await page.route(
+    /\/(?:portfolio-data|github-pages-data)\.js$/,
+    async (route) => {
+      const response = await route.fetch();
+      await route.fulfill({
+        response,
+        body: (await response.text()).replaceAll(
+          "https://nomanova.co.za/",
+          "https://nomanova.vercel.app/",
+        ),
+      });
+    },
+  );
+  await page.goto("/portfolio/?view=live:nomanova");
+  await expect(
+    page.getByRole("link", { name: "View website", exact: true }),
+  ).toHaveAttribute("href", "https://nomanova.co.za/");
+  await page
+    .getByRole("button", { name: "Read case study", exact: true })
+    .click();
+  await expect(
+    page.getByRole("link", { name: "View live website", exact: true }),
+  ).toHaveAttribute("href", "https://nomanova.co.za/");
+  await page.reload();
+  await expect(
+    page.getByRole("link", { name: "View live website", exact: true }),
+  ).toHaveAttribute("href", "https://nomanova.co.za/");
+});

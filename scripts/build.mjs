@@ -1,8 +1,38 @@
 import { readFile, writeFile, mkdir, cp, rm, readdir } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { PROJECTS, PROFILE } from "../portfolio-data.js";
 import { safe } from "../modules/utils.js";
 const origin = "https://frankd-ux.github.io/portfolio/";
-const index = await readFile("index.html", "utf8");
+let index = await readFile("index.html", "utf8");
+// Map every browser import to the same content-versioned data modules, including
+// imports from cached app modules and direct project pages.
+const imports = {};
+for (const file of ["portfolio-data.js", "github-pages-data.js"]) {
+  const version = createHash("sha256")
+    .update(await readFile(file))
+    .digest("hex")
+    .slice(0, 12);
+  imports["./" + file] = "./" + file + "?v=" + version;
+  index = index.replace(
+    new RegExp(
+      'href="' + file.replaceAll(".", "\\.") + '(?:\\?v=[^"]*)?"',
+      "g",
+    ),
+    'href="' + file + "?v=" + version + '"',
+  );
+}
+const dataImports = `<script type="importmap" id="portfolioDataImports">${JSON.stringify({ imports })}</script>`;
+if (index.includes('id="portfolioDataImports"'))
+  index = index.replace(
+    /<script type="importmap" id="portfolioDataImports">.*?<\/script>/,
+    dataImports,
+  );
+else
+  index = index.replace(
+    '  <link rel="modulepreload"',
+    "  " + dataImports + '\n  <link rel="modulepreload"',
+  );
+await writeFile("index.html", index);
 await mkdir("projects", { recursive: true });
 const summary = (p) =>
   `<article role="main" id="staticSummary" class="static-summary"><a href="./">Frank Ndlovu — portfolio</a><h1>${safe(p.name)}</h1><p>${safe(p.lifecycle)}</p><p>${safe(p.description)}</p><h2>Problem</h2><p>${safe(p.challenge)}</p><h2>My contribution</h2><p>${safe(p.contribution)}</p><h2>Result and limitations</h2><p>${safe(p.result)}</p><h2>Evidence</h2><p>${safe(p.evidence)}</p><h2>Technology</h2><p>${p.stack.map(safe).join(" · ")}</p><img src="${safe(p.diagram)}" alt="${safe(p.diagramCaption)}" width="1000" height="600">${p.sections.map((s) => `<section><h2>${safe(s.title)}</h2>${s.paragraphs.map((t) => `<p>${safe(t)}</p>`).join("")}</section>`).join("")}${p.source ? `<p><a href="${safe(p.source)}">Public source repository</a></p>` : ""}${p.link ? `<p><a href="${safe(p.link)}">Website</a></p>` : ""}<nav><a href="?view=selected">Selected work</a> · <a href="?view=${safe(p.category)}">Category</a></nav></article>`;
