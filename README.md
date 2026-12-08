@@ -67,7 +67,7 @@ The command discovers all public owner repositories with pagination, ignores for
 
 New candidates go to ignored `.sync-review/`. An incomplete API/rate-limit run exits unsuccessfully and preserves the last valid inventory; unreachable deployment observations retain the last successful timestamp. Tokens, when used, stay in the process and are sent only to GitHub API hosts. Never add a token to site data or browser JavaScript. Use minimal read access.
 
-Review `.github/workflows/project-sync.yml` output via the owner-only Actions artifact. The weekly/manual job has `contents: read`, uploads metadata for review and does not commit. To publish a new project: investigate attribution, confidentiality, source and deployment; add a stable allowlist ID; write a bounded case/archive entry; capture and label actual screens; regenerate pages; run checks; review and commit. Keep manually reviewed narratives separate from freshly discovered revisions.
+The inactive template is `docs/github-actions/project-sync.yml`. After owner activation with workflow permission, review its output via the owner-only Actions artifact. The weekly/manual job has `contents: read`, uploads metadata for review and does not commit. To publish a new project: investigate attribution, confidentiality, source and deployment; add a stable allowlist ID; write a bounded case/archive entry; capture and label actual screens; regenerate pages; run checks; review and commit. Keep manually reviewed narratives separate from freshly discovered revisions.
 
 The older `sync:pages` command delegates to the same guarded owner workflow for compatibility. There are no maintainer commands in visitor copy.
 
@@ -75,7 +75,7 @@ The older `sync:pages` command delegates to the same guarded owner workflow for 
 
 Existing GitHub Pages configuration remains **legacy branch publishing from main, repository root**, at `https://frankd-ux.github.io/portfolio/`. No deployment has been performed by this work.
 
-The validation workflow has read-only repository permissions and no Pages/id-token write permissions. Before any future release, protect main with the validation check and owner review. Legacy Pages can publish a main update independently of CI: owner branch protection is the release gate. Build and commit generated project files before an approved main merge. Do not upload docs/research/tooling as a new deployment artifact.
+The validation template at `docs/github-actions/validate.yml` has read-only repository permissions and no Pages/id-token write permissions. GitHub rejected activation because the connected OAuth credential lacks the workflow scope; no remote CI pass is claimed. Before any future release, protect main with the validation check and owner review. Legacy Pages can publish a main update independently of CI: owner branch protection is the release gate. Build and commit generated project files before an approved main merge. Do not upload docs/research/tooling as a new deployment artifact.
 
 No automatic deployment command is supplied. After explicit release approval, use the existing branch publishing mechanism; do not silently switch Pages configuration. Rollback is a reviewed revert on main followed by the existing Pages build. Verify project URLs, assets, canonical metadata and mobile interactions after an authorised deployment.
 

@@ -1,0 +1,113 @@
+{
+  "method": "Local Chrome, new browser contexts, static HTTP server, no network/CPU throttling; single navigation at each viewport. Resource transfer includes tooling-module overhead and excludes top document. No Lighthouse or field Core Web Vitals claim. Timings are noisy and do not demonstrate a speed improvement.",
+  "viewports": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "beforeResourceTransferBytes": 3926672,
+      "afterResourceTransferBytes": 2243094,
+      "reductionPercent": 42.9,
+      "beforeDOMContentLoadedMs": 234.5,
+      "afterDOMContentLoadedMs": 212.1
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "beforeResourceTransferBytes": 3926672,
+      "afterResourceTransferBytes": 2243094,
+      "reductionPercent": 42.9,
+      "beforeDOMContentLoadedMs": 154.4,
+      "afterDOMContentLoadedMs": 190.9
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "beforeResourceTransferBytes": 6460954,
+      "afterResourceTransferBytes": 2575308,
+      "reductionPercent": 60.1,
+      "beforeDOMContentLoadedMs": 167.5,
+      "afterDOMContentLoadedMs": 172.4
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "beforeResourceTransferBytes": 6460954,
+      "afterResourceTransferBytes": 2575308,
+      "reductionPercent": 60.1,
+      "beforeDOMContentLoadedMs": 172.9,
+      "afterDOMContentLoadedMs": 219.6
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "beforeResourceTransferBytes": 6460954,
+      "afterResourceTransferBytes": 2575308,
+      "reductionPercent": 60.1,
+      "beforeDOMContentLoadedMs": 148.4,
+      "afterDOMContentLoadedMs": 228.1
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "beforeResourceTransferBytes": 6460954,
+      "afterResourceTransferBytes": 2575308,
+      "reductionPercent": 60.1,
+      "beforeDOMContentLoadedMs": 134.5,
+      "afterDOMContentLoadedMs": 193.5
+    }
+  ],
+  "credentials": [
+    {
+      "source": "assets/certifications/github-foundations.png",
+      "sourceBytes": 1086588,
+      "deliveryBytes": 8074
+    },
+    {
+      "source": "assets/certifications/Rita africa .png",
+      "sourceBytes": 1532603,
+      "deliveryBytes": 12674
+    },
+    {
+      "source": "assets/certifications/ALX.png",
+      "sourceBytes": 1438311,
+      "deliveryBytes": 13308
+    },
+    {
+      "source": "assets/certifications/microsoft-cybersecurity.png",
+      "sourceBytes": 62289,
+      "deliveryBytes": 8536
+    },
+    {
+      "source": "assets/certifications/comptia-security-plus.png",
+      "sourceBytes": 30638,
+      "deliveryBytes": 12528
+    },
+    {
+      "source": "assets/certifications/google-cybersecurity.png",
+      "sourceBytes": 257403,
+      "deliveryBytes": 7162
+    },
+    {
+      "source": "assets/certifications/FNB.png",
+      "sourceBytes": 1517295,
+      "deliveryBytes": 14486
+    },
+    {
+      "source": "assets/certifications/Oracle .png",
+      "sourceBytes": 1243336,
+      "deliveryBytes": 10630
+    }
+  ]
+}

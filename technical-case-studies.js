@@ -352,7 +352,16 @@ const publicStudies = {
   evidence:'Existing portfolio/GitHub inventory records the source review and owner-provided deployment. No new repository inspection or remote functional acceptance is asserted for Nomanova.',
   status:'Implemented website customization · owner-provided public destination',
   diagramCaption:'Static training content and brochure/contact journeys; this is not an LMS architecture.'
- }
+ },
+ 'botha-copo-attorneys': {
+   summary:'A React 19 / TypeScript / Tailwind CSS law firm website with dedicated practice-area pages, team profiles and GitHub Actions deployment to GitHub Pages.',
+   contribution:'I built a responsive React SPA with React Router v8, Tailwind CSS v4 and TypeScript 5.7, deployed through a GitHub Actions workflow on every push to main. The website presents the firms conveyancing, litigation, family, immigration, insurance and commercial law practice areas along with partner and associate profiles.',
+   architecture:'React 19 and Vite 8 produce a client-side SPA. Tailwind CSS v4 handles responsive styling. GitHub Actions runs the Vite build and deploys to GitHub Pages. There is no backend API, case management system or submission endpoint in the inspected project.',
+   challenge:'A law firm website must communicate trust and competence without implying that legal advice is provided through the website. Practice-area descriptions and team profiles need to be clear on mobile and desktop. The GitHub Pages base path must be consistent with React Router basename and Vite configuration.',
+   evidence:'Repository inspected at github.com/FRANKD-UX/botha-copo-attorneys; contains React/TypeScript source, GitHub Actions workflow and README with firm details. Live site served from frankd-ux.github.io/botha-copo-attorneys/. No remote functional acceptance was performed.',
+   status:'Implemented static SPA \u00b7 GitHub Pages deployment',
+   diagramCaption:'React SPA to GitHub Pages via GitHub Actions. No backend or case management system is asserted.'
+  }
 };
 for (const [id, p] of Object.entries(publicStudies)) {
  TECHNICAL_CASES[id] = {

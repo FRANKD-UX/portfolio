@@ -1,0 +1,2233 @@
+[
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "errors": [],
+    "failed": [],
+    "focuses": [
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "BODY",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "portraitClose",
+        "inDialog": false
+      }
+    ],
+    "axe": [],
+    "perf": {
+      "navigation": {
+        "name": "http://127.0.0.1:4273/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 235.7999999821186,
+        "navigationId": 2380,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 1.699999988079071,
+        "domainLookupStart": 1.699999988079071,
+        "domainLookupEnd": 1.699999988079071,
+        "connectStart": 1.699999988079071,
+        "secureConnectionStart": 0,
+        "connectEnd": 1.699999988079071,
+        "requestStart": 4.699999988079071,
+        "responseStart": 6.199999988079071,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 6.199999988079071,
+        "responseEnd": 7.699999988079071,
+        "transferSize": 6974,
+        "encodedBodySize": 6674,
+        "decodedBodySize": 6674,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 44.29999998211861,
+        "domContentLoadedEventStart": 232.69999998807907,
+        "domContentLoadedEventEnd": 234.5,
+        "domComplete": 235.7999999821186,
+        "loadEventStart": 235.7999999821186,
+        "loadEventEnd": 235.7999999821186,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "low"
+        }
+      },
+      "resources": [
+        {
+          "name": "http://127.0.0.1:4273/styles.css",
+          "bytes": 45992,
+          "duration": 32.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/concept.css",
+          "bytes": 22655,
+          "duration": 44.20000001788139
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase2.css",
+          "bytes": 7011,
+          "duration": 51.10000002384186
+        },
+        {
+          "name": "http://127.0.0.1:4273/transitions.css",
+          "bytes": 13505,
+          "duration": 50.900000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3a.css",
+          "bytes": 5932,
+          "duration": 51.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3b.css",
+          "bytes": 867,
+          "duration": 50.89999997615814
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3c.css",
+          "bytes": 14007,
+          "duration": 60.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-content.css",
+          "bytes": 2961,
+          "duration": 61.30000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/open-labels-clean.webp",
+          "bytes": 902056,
+          "duration": 119.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/object-bed.webp",
+          "bytes": 680270,
+          "duration": 118.2000000178814
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/profile/frank-portrait.jpg",
+          "bytes": 152606,
+          "duration": 84.90000000596046
+        },
+        {
+          "name": "http://127.0.0.1:4273/app.js",
+          "bytes": 30486,
+          "duration": 83.2999999821186
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/open-concept.webp",
+          "bytes": 208020,
+          "duration": 39.60000002384186
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/closed-concept.webp",
+          "bytes": 166130,
+          "duration": 25.69999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-SemiBold.woff2",
+          "bytes": 69688,
+          "duration": 77.59999999403954
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-Regular.woff2",
+          "bytes": 65380,
+          "duration": 77.59999999403954
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/Inter-Variable.ttf",
+          "bytes": 876876,
+          "duration": 80.7999999821186
+        },
+        {
+          "name": "http://127.0.0.1:4273/portfolio-data.js",
+          "bytes": 25132,
+          "duration": 16.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/github-pages-data.js",
+          "bytes": 3924,
+          "duration": 15.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-case-studies.js",
+          "bytes": 66816,
+          "duration": 14
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/layers.json",
+          "bytes": 2887,
+          "duration": 11.900000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/favicon.svg",
+          "bytes": 524,
+          "duration": 7
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/phone.webp",
+          "bytes": 51320,
+          "duration": 16
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/camera.webp",
+          "bytes": 65654,
+          "duration": 16
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id.webp",
+          "bytes": 45266,
+          "duration": 16
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id-raised.webp",
+          "bytes": 45858,
+          "duration": 16.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder.webp",
+          "bytes": 52090,
+          "duration": 16.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder-raised.webp",
+          "bytes": 52298,
+          "duration": 16.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/idea.webp",
+          "bytes": 37874,
+          "duration": 30.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/swatch.webp",
+          "bytes": 57066,
+          "duration": 30.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/peripheral-interactions.js",
+          "bytes": 4813,
+          "duration": 2.800000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/layers.json",
+          "bytes": 1564,
+          "duration": 2.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil-bed.webp",
+          "bytes": 27632,
+          "duration": 12.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil.webp",
+          "bytes": 44468,
+          "duration": 12.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen-bed.webp",
+          "bytes": 6114,
+          "duration": 26.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen.webp",
+          "bytes": 16984,
+          "duration": 26.30000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb-bed.webp",
+          "bytes": 6474,
+          "duration": 26.30000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left-bed.webp",
+          "bytes": 3608,
+          "duration": 25.80000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb.webp",
+          "bytes": 18046,
+          "duration": 26.200000017881393
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left.webp",
+          "bytes": 11984,
+          "duration": 26.399999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right-bed.webp",
+          "bytes": 3122,
+          "duration": 35.89999997615814
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right.webp",
+          "bytes": 10712,
+          "duration": 40.19999998807907
+        }
+      ]
+    }
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "errors": [],
+    "failed": [],
+    "focuses": [
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "BODY",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "portraitClose",
+        "inDialog": false
+      }
+    ],
+    "axe": [],
+    "perf": {
+      "navigation": {
+        "name": "http://127.0.0.1:4273/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 156.39999997615814,
+        "navigationId": 4185,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 1.5999999940395355,
+        "domainLookupStart": 1.5999999940395355,
+        "domainLookupEnd": 1.5999999940395355,
+        "connectStart": 1.5999999940395355,
+        "secureConnectionStart": 0,
+        "connectEnd": 1.5999999940395355,
+        "requestStart": 3.399999976158142,
+        "responseStart": 6.399999976158142,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 6.399999976158142,
+        "responseEnd": 6.699999988079071,
+        "transferSize": 6974,
+        "encodedBodySize": 6674,
+        "decodedBodySize": 6674,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 37.29999998211861,
+        "domContentLoadedEventStart": 154.39999997615814,
+        "domContentLoadedEventEnd": 154.39999997615814,
+        "domComplete": 156.39999997615814,
+        "loadEventStart": 156.39999997615814,
+        "loadEventEnd": 156.39999997615814,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "low"
+        }
+      },
+      "resources": [
+        {
+          "name": "http://127.0.0.1:4273/styles.css",
+          "bytes": 45992,
+          "duration": 24.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/concept.css",
+          "bytes": 22655,
+          "duration": 31.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/transitions.css",
+          "bytes": 13505,
+          "duration": 27.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase2.css",
+          "bytes": 7011,
+          "duration": 32
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3a.css",
+          "bytes": 5932,
+          "duration": 32.10000002384186
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3b.css",
+          "bytes": 867,
+          "duration": 31.69999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3c.css",
+          "bytes": 14007,
+          "duration": 36.900000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-content.css",
+          "bytes": 2961,
+          "duration": 35.69999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/open-labels-clean.webp",
+          "bytes": 902056,
+          "duration": 73.80000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/profile/frank-portrait.jpg",
+          "bytes": 152606,
+          "duration": 56.70000001788139
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/object-bed.webp",
+          "bytes": 680270,
+          "duration": 71.2000000178814
+        },
+        {
+          "name": "http://127.0.0.1:4273/app.js",
+          "bytes": 30486,
+          "duration": 40
+        },
+        {
+          "name": "http://127.0.0.1:4273/portfolio-data.js",
+          "bytes": 25132,
+          "duration": 16.399999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4273/github-pages-data.js",
+          "bytes": 3924,
+          "duration": 15.299999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/open-concept.webp",
+          "bytes": 208020,
+          "duration": 17.69999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/closed-concept.webp",
+          "bytes": 166130,
+          "duration": 19.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-SemiBold.woff2",
+          "bytes": 69688,
+          "duration": 40.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-Regular.woff2",
+          "bytes": 65380,
+          "duration": 40.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/Inter-Variable.ttf",
+          "bytes": 876876,
+          "duration": 50.89999997615814
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-case-studies.js",
+          "bytes": 66816,
+          "duration": 13.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/layers.json",
+          "bytes": 2887,
+          "duration": 3.699999988079071
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/favicon.svg",
+          "bytes": 524,
+          "duration": 5.0999999940395355
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/phone.webp",
+          "bytes": 51320,
+          "duration": 16.299999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/camera.webp",
+          "bytes": 65654,
+          "duration": 15.200000017881393
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id.webp",
+          "bytes": 45266,
+          "duration": 14.200000017881393
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id-raised.webp",
+          "bytes": 45858,
+          "duration": 14.399999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder.webp",
+          "bytes": 52090,
+          "duration": 14.799999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder-raised.webp",
+          "bytes": 52298,
+          "duration": 14.799999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/idea.webp",
+          "bytes": 37874,
+          "duration": 18.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/swatch.webp",
+          "bytes": 57066,
+          "duration": 19.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/peripheral-interactions.js",
+          "bytes": 4813,
+          "duration": 3.399999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/layers.json",
+          "bytes": 1564,
+          "duration": 2.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil-bed.webp",
+          "bytes": 27632,
+          "duration": 8.699999988079071
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil.webp",
+          "bytes": 44468,
+          "duration": 8.600000023841858
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen-bed.webp",
+          "bytes": 6114,
+          "duration": 9.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen.webp",
+          "bytes": 16984,
+          "duration": 10.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb-bed.webp",
+          "bytes": 6474,
+          "duration": 14
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb.webp",
+          "bytes": 18046,
+          "duration": 14.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left-bed.webp",
+          "bytes": 3608,
+          "duration": 15.399999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left.webp",
+          "bytes": 11984,
+          "duration": 19.299999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right-bed.webp",
+          "bytes": 3122,
+          "duration": 19.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right.webp",
+          "bytes": 10712,
+          "duration": 19.599999994039536
+        }
+      ]
+    }
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "errors": [],
+    "failed": [],
+    "focuses": [
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "BODY",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "portraitClose",
+        "inDialog": false
+      }
+    ],
+    "axe": [],
+    "perf": {
+      "navigation": {
+        "name": "http://127.0.0.1:4273/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 168.80000001192093,
+        "navigationId": 2693,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 1.5,
+        "domainLookupStart": 1.5,
+        "domainLookupEnd": 1.5,
+        "connectStart": 1.5,
+        "secureConnectionStart": 0,
+        "connectEnd": 1.5,
+        "requestStart": 4,
+        "responseStart": 5.200000017881393,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 5.200000017881393,
+        "responseEnd": 5.700000017881393,
+        "transferSize": 6974,
+        "encodedBodySize": 6674,
+        "decodedBodySize": 6674,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 28,
+        "domContentLoadedEventStart": 167.5,
+        "domContentLoadedEventEnd": 167.5,
+        "domComplete": 168.7000000178814,
+        "loadEventStart": 168.7000000178814,
+        "loadEventEnd": 168.80000001192093,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "low"
+        }
+      },
+      "resources": [
+        {
+          "name": "http://127.0.0.1:4273/styles.css",
+          "bytes": 45992,
+          "duration": 28.30000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/concept.css",
+          "bytes": 22655,
+          "duration": 27.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/transitions.css",
+          "bytes": 13505,
+          "duration": 28.30000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase2.css",
+          "bytes": 7011,
+          "duration": 36
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3a.css",
+          "bytes": 5932,
+          "duration": 42.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3b.css",
+          "bytes": 867,
+          "duration": 41.70000001788139
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3c.css",
+          "bytes": 14007,
+          "duration": 42.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-content.css",
+          "bytes": 2961,
+          "duration": 42.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/open-labels-clean.webp",
+          "bytes": 902056,
+          "duration": 55.69999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/object-bed.webp",
+          "bytes": 680270,
+          "duration": 62.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/profile/frank-portrait.jpg",
+          "bytes": 152606,
+          "duration": 54
+        },
+        {
+          "name": "http://127.0.0.1:4273/app.js",
+          "bytes": 30486,
+          "duration": 44
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/desk-canonical-margin-extended.webp",
+          "bytes": 2534282,
+          "duration": 42.70000001788139
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/open-concept.webp",
+          "bytes": 208020,
+          "duration": 16.69999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/closed-concept.webp",
+          "bytes": 166130,
+          "duration": 15.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-SemiBold.woff2",
+          "bytes": 69688,
+          "duration": 32.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-Regular.woff2",
+          "bytes": 65380,
+          "duration": 32.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/Inter-Variable.ttf",
+          "bytes": 876876,
+          "duration": 34.80000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/portfolio-data.js",
+          "bytes": 25132,
+          "duration": 14.300000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/github-pages-data.js",
+          "bytes": 3924,
+          "duration": 14.100000023841858
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-case-studies.js",
+          "bytes": 66816,
+          "duration": 7.9000000059604645
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/layers.json",
+          "bytes": 2887,
+          "duration": 14.899999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/favicon.svg",
+          "bytes": 524,
+          "duration": 9.800000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/phone.webp",
+          "bytes": 51320,
+          "duration": 35.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/camera.webp",
+          "bytes": 65654,
+          "duration": 37.70000001788139
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id.webp",
+          "bytes": 45266,
+          "duration": 38.20000001788139
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id-raised.webp",
+          "bytes": 45858,
+          "duration": 38.89999997615814
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder.webp",
+          "bytes": 52090,
+          "duration": 40.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder-raised.webp",
+          "bytes": 52298,
+          "duration": 41.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/idea.webp",
+          "bytes": 37874,
+          "duration": 48.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/swatch.webp",
+          "bytes": 57066,
+          "duration": 49.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/peripheral-interactions.js",
+          "bytes": 4813,
+          "duration": 8.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/layers.json",
+          "bytes": 1564,
+          "duration": 4.100000023841858
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil-bed.webp",
+          "bytes": 27632,
+          "duration": 13.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil.webp",
+          "bytes": 44468,
+          "duration": 13.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen-bed.webp",
+          "bytes": 6114,
+          "duration": 13.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen.webp",
+          "bytes": 16984,
+          "duration": 13.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb-bed.webp",
+          "bytes": 6474,
+          "duration": 13.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb.webp",
+          "bytes": 18046,
+          "duration": 13.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left-bed.webp",
+          "bytes": 3608,
+          "duration": 30
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left.webp",
+          "bytes": 11984,
+          "duration": 30.30000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right.webp",
+          "bytes": 10712,
+          "duration": 30.399999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right-bed.webp",
+          "bytes": 3122,
+          "duration": 30.099999994039536
+        }
+      ]
+    }
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "errors": [],
+    "failed": [],
+    "focuses": [
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "BODY",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "homeBtn",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "projectsToggle",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      }
+    ],
+    "axe": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "tags": [
+          "cat.semantics",
+          "wcag21a",
+          "wcag253",
+          "EN-301-549",
+          "EN-9.2.5.3",
+          "RGAAv4",
+          "RGAA-6.1.5"
+        ],
+        "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "label-content-name-mismatch",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Text inside the element is not included in the accessible name"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<button class=\"nav__brand\" id=\"homeBtn\" type=\"button\" aria-label=\"Return to closed box\"><span class=\"nav__dot\"></span>Frank Ndlovu</button>",
+            "target": [
+              "#homeBtn"
+            ],
+            "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+          },
+          {
+            "any": [
+              {
+                "id": "label-content-name-mismatch",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Text inside the element is not included in the accessible name"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<button class=\"object object--id ob...\" type=\"button\" data-open=\"about\" aria-label=\"Open about Frank\" style=\"left: 642px !importa...\">",
+            "target": [
+              ".object--id"
+            ],
+            "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+          }
+        ]
+      }
+    ],
+    "perf": {
+      "navigation": {
+        "name": "http://127.0.0.1:4273/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 175.90000000596046,
+        "navigationId": 1697,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.5,
+        "domainLookupStart": 0.5,
+        "domainLookupEnd": 0.5,
+        "connectStart": 0.5,
+        "secureConnectionStart": 0,
+        "connectEnd": 0.5,
+        "requestStart": 3,
+        "responseStart": 5.199999988079071,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 5.199999988079071,
+        "responseEnd": 5.699999988079071,
+        "transferSize": 6974,
+        "encodedBodySize": 6674,
+        "decodedBodySize": 6674,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 35,
+        "domContentLoadedEventStart": 171.90000000596046,
+        "domContentLoadedEventEnd": 172.90000000596046,
+        "domComplete": 175,
+        "loadEventStart": 175.90000000596046,
+        "loadEventEnd": 175.90000000596046,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "resources": [
+        {
+          "name": "http://127.0.0.1:4273/styles.css",
+          "bytes": 45992,
+          "duration": 26.799999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/concept.css",
+          "bytes": 22655,
+          "duration": 30.600000023841858
+        },
+        {
+          "name": "http://127.0.0.1:4273/transitions.css",
+          "bytes": 13505,
+          "duration": 32.69999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase2.css",
+          "bytes": 7011,
+          "duration": 32.79999998211861
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3a.css",
+          "bytes": 5932,
+          "duration": 40.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3b.css",
+          "bytes": 867,
+          "duration": 39.900000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3c.css",
+          "bytes": 14007,
+          "duration": 40.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-content.css",
+          "bytes": 2961,
+          "duration": 40.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/open-labels-clean.webp",
+          "bytes": 902056,
+          "duration": 67.90000000596046
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/profile/frank-portrait.jpg",
+          "bytes": 152606,
+          "duration": 57.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/object-bed.webp",
+          "bytes": 680270,
+          "duration": 69.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/app.js",
+          "bytes": 30486,
+          "duration": 40.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/desk-canonical-margin-extended.webp",
+          "bytes": 2534282,
+          "duration": 54.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/open-concept.webp",
+          "bytes": 208020,
+          "duration": 13.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/closed-concept.webp",
+          "bytes": 166130,
+          "duration": 11.300000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-SemiBold.woff2",
+          "bytes": 69688,
+          "duration": 49.900000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-Regular.woff2",
+          "bytes": 65380,
+          "duration": 62.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/Inter-Variable.ttf",
+          "bytes": 876876,
+          "duration": 70.2000000178814
+        },
+        {
+          "name": "http://127.0.0.1:4273/portfolio-data.js",
+          "bytes": 25132,
+          "duration": 25.900000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/github-pages-data.js",
+          "bytes": 3924,
+          "duration": 25
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-case-studies.js",
+          "bytes": 66816,
+          "duration": 10.300000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/layers.json",
+          "bytes": 2887,
+          "duration": 9.899999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/favicon.svg",
+          "bytes": 524,
+          "duration": 4.199999988079071
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/phone.webp",
+          "bytes": 51320,
+          "duration": 13.300000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/camera.webp",
+          "bytes": 65654,
+          "duration": 18.900000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id.webp",
+          "bytes": 45266,
+          "duration": 13.399999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id-raised.webp",
+          "bytes": 45858,
+          "duration": 19.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder.webp",
+          "bytes": 52090,
+          "duration": 19
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder-raised.webp",
+          "bytes": 52298,
+          "duration": 14.299999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/idea.webp",
+          "bytes": 37874,
+          "duration": 15
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/swatch.webp",
+          "bytes": 57066,
+          "duration": 13.600000023841858
+        },
+        {
+          "name": "http://127.0.0.1:4273/peripheral-interactions.js",
+          "bytes": 4813,
+          "duration": 6.600000023841858
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/layers.json",
+          "bytes": 1564,
+          "duration": 5.700000017881393
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil-bed.webp",
+          "bytes": 27632,
+          "duration": 12
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil.webp",
+          "bytes": 44468,
+          "duration": 17.30000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen-bed.webp",
+          "bytes": 6114,
+          "duration": 21.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen.webp",
+          "bytes": 16984,
+          "duration": 21.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb-bed.webp",
+          "bytes": 6474,
+          "duration": 21.399999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb.webp",
+          "bytes": 18046,
+          "duration": 21.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left-bed.webp",
+          "bytes": 3608,
+          "duration": 20.80000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left.webp",
+          "bytes": 11984,
+          "duration": 28.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right-bed.webp",
+          "bytes": 3122,
+          "duration": 30.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right.webp",
+          "bytes": 10712,
+          "duration": 30.80000001192093
+        }
+      ]
+    }
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "errors": [],
+    "failed": [],
+    "focuses": [
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "BODY",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "homeBtn",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "projectsToggle",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      }
+    ],
+    "axe": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "tags": [
+          "cat.semantics",
+          "wcag21a",
+          "wcag253",
+          "EN-301-549",
+          "EN-9.2.5.3",
+          "RGAAv4",
+          "RGAA-6.1.5"
+        ],
+        "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "label-content-name-mismatch",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Text inside the element is not included in the accessible name"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<button class=\"nav__brand\" id=\"homeBtn\" type=\"button\" aria-label=\"Return to closed box\"><span class=\"nav__dot\"></span>Frank Ndlovu</button>",
+            "target": [
+              "#homeBtn"
+            ],
+            "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+          },
+          {
+            "any": [
+              {
+                "id": "label-content-name-mismatch",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Text inside the element is not included in the accessible name"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<button class=\"object object--id ob...\" type=\"button\" data-open=\"about\" aria-label=\"Open about Frank\" style=\"left: 642px !importa...\">",
+            "target": [
+              ".object--id"
+            ],
+            "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+          }
+        ]
+      }
+    ],
+    "perf": {
+      "navigation": {
+        "name": "http://127.0.0.1:4273/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 155.2000000178814,
+        "navigationId": 9837,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.4000000059604645,
+        "domainLookupStart": 0.4000000059604645,
+        "domainLookupEnd": 0.4000000059604645,
+        "connectStart": 0.4000000059604645,
+        "secureConnectionStart": 0,
+        "connectEnd": 0.4000000059604645,
+        "requestStart": 2.600000023841858,
+        "responseStart": 9.100000023841858,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 9.100000023841858,
+        "responseEnd": 9.600000023841858,
+        "transferSize": 6974,
+        "encodedBodySize": 6674,
+        "decodedBodySize": 6674,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 35.70000001788139,
+        "domContentLoadedEventStart": 148.30000001192093,
+        "domContentLoadedEventEnd": 148.40000000596046,
+        "domComplete": 155.2000000178814,
+        "loadEventStart": 155.2000000178814,
+        "loadEventEnd": 155.2000000178814,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      },
+      "resources": [
+        {
+          "name": "http://127.0.0.1:4273/styles.css",
+          "bytes": 45992,
+          "duration": 24.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/concept.css",
+          "bytes": 22655,
+          "duration": 32.60000002384186
+        },
+        {
+          "name": "http://127.0.0.1:4273/transitions.css",
+          "bytes": 13505,
+          "duration": 32.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase2.css",
+          "bytes": 7011,
+          "duration": 40.79999998211861
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3a.css",
+          "bytes": 5932,
+          "duration": 41.69999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3b.css",
+          "bytes": 867,
+          "duration": 39.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-content.css",
+          "bytes": 2961,
+          "duration": 41.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3c.css",
+          "bytes": 14007,
+          "duration": 41.80000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/open-labels-clean.webp",
+          "bytes": 902056,
+          "duration": 68.09999999403954
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/object-bed.webp",
+          "bytes": 680270,
+          "duration": 63.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/profile/frank-portrait.jpg",
+          "bytes": 152606,
+          "duration": 50.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/app.js",
+          "bytes": 30486,
+          "duration": 46.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/portfolio-data.js",
+          "bytes": 25132,
+          "duration": 7.9000000059604645
+        },
+        {
+          "name": "http://127.0.0.1:4273/github-pages-data.js",
+          "bytes": 3924,
+          "duration": 7.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/desk-canonical-margin-extended.webp",
+          "bytes": 2534282,
+          "duration": 37.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/open-concept.webp",
+          "bytes": 208020,
+          "duration": 16.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/closed-concept.webp",
+          "bytes": 166130,
+          "duration": 15.200000017881393
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-SemiBold.woff2",
+          "bytes": 69688,
+          "duration": 33.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-Regular.woff2",
+          "bytes": 65380,
+          "duration": 37.20000001788139
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/Inter-Variable.ttf",
+          "bytes": 876876,
+          "duration": 46.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-case-studies.js",
+          "bytes": 66816,
+          "duration": 14.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/layers.json",
+          "bytes": 2887,
+          "duration": 3.800000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/favicon.svg",
+          "bytes": 524,
+          "duration": 12.800000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/phone.webp",
+          "bytes": 51320,
+          "duration": 13.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/camera.webp",
+          "bytes": 65654,
+          "duration": 13.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id.webp",
+          "bytes": 45266,
+          "duration": 22.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id-raised.webp",
+          "bytes": 45858,
+          "duration": 22.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder.webp",
+          "bytes": 52090,
+          "duration": 25.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder-raised.webp",
+          "bytes": 52298,
+          "duration": 25.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/idea.webp",
+          "bytes": 37874,
+          "duration": 25
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/swatch.webp",
+          "bytes": 57066,
+          "duration": 25.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/peripheral-interactions.js",
+          "bytes": 4813,
+          "duration": 4.0999999940395355
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/layers.json",
+          "bytes": 1564,
+          "duration": 2.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil-bed.webp",
+          "bytes": 27632,
+          "duration": 9.800000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil.webp",
+          "bytes": 44468,
+          "duration": 9.899999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen-bed.webp",
+          "bytes": 6114,
+          "duration": 8.800000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen.webp",
+          "bytes": 16984,
+          "duration": 8.900000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb-bed.webp",
+          "bytes": 6474,
+          "duration": 8.799999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb.webp",
+          "bytes": 18046,
+          "duration": 9
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left-bed.webp",
+          "bytes": 3608,
+          "duration": 12.799999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left.webp",
+          "bytes": 11984,
+          "duration": 12.900000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right-bed.webp",
+          "bytes": 3122,
+          "duration": 12.800000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right.webp",
+          "bytes": 10712,
+          "duration": 13
+        }
+      ]
+    }
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "errors": [],
+    "failed": [],
+    "focuses": [
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "inDialog": true
+      },
+      {
+        "tag": "BODY",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "homeBtn",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "projectsToggle",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "inDialog": false
+      }
+    ],
+    "axe": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "tags": [
+          "cat.semantics",
+          "wcag21a",
+          "wcag253",
+          "EN-301-549",
+          "EN-9.2.5.3",
+          "RGAAv4",
+          "RGAA-6.1.5"
+        ],
+        "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "label-content-name-mismatch",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Text inside the element is not included in the accessible name"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<button class=\"nav__brand\" id=\"homeBtn\" type=\"button\" aria-label=\"Return to closed box\"><span class=\"nav__dot\"></span>Frank Ndlovu</button>",
+            "target": [
+              "#homeBtn"
+            ],
+            "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+          },
+          {
+            "any": [
+              {
+                "id": "label-content-name-mismatch",
+                "data": null,
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Text inside the element is not included in the accessible name"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<button class=\"object object--id ob...\" type=\"button\" data-open=\"about\" aria-label=\"Open about Frank\" style=\"left: 642px !importa...\">",
+            "target": [
+              ".object--id"
+            ],
+            "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+          }
+        ]
+      }
+    ],
+    "perf": {
+      "navigation": {
+        "name": "http://127.0.0.1:4273/",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 136.19999998807907,
+        "navigationId": 1775,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "http/1.1",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 1.4000000059604645,
+        "domainLookupStart": 1.4000000059604645,
+        "domainLookupEnd": 1.4000000059604645,
+        "connectStart": 1.4000000059604645,
+        "secureConnectionStart": 0,
+        "connectEnd": 1.4000000059604645,
+        "requestStart": 2.2999999821186066,
+        "responseStart": 4.9000000059604645,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 4.9000000059604645,
+        "responseEnd": 5.199999988079071,
+        "transferSize": 6974,
+        "encodedBodySize": 6674,
+        "decodedBodySize": 6674,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 28.099999994039536,
+        "domContentLoadedEventStart": 134.2999999821186,
+        "domContentLoadedEventEnd": 134.5,
+        "domComplete": 136.19999998807907,
+        "loadEventStart": 136.19999998807907,
+        "loadEventEnd": 136.19999998807907,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "low"
+        }
+      },
+      "resources": [
+        {
+          "name": "http://127.0.0.1:4273/styles.css",
+          "bytes": 45992,
+          "duration": 16.80000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/concept.css",
+          "bytes": 22655,
+          "duration": 17.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/transitions.css",
+          "bytes": 13505,
+          "duration": 17.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase2.css",
+          "bytes": 7011,
+          "duration": 17.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3a.css",
+          "bytes": 5932,
+          "duration": 16.69999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3b.css",
+          "bytes": 867,
+          "duration": 16.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-content.css",
+          "bytes": 2961,
+          "duration": 22.700000017881393
+        },
+        {
+          "name": "http://127.0.0.1:4273/phase3c.css",
+          "bytes": 14007,
+          "duration": 23.200000017881393
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/profile/frank-portrait.jpg",
+          "bytes": 152606,
+          "duration": 38
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/object-bed.webp",
+          "bytes": 680270,
+          "duration": 63.79999998211861
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/open-labels-clean.webp",
+          "bytes": 902056,
+          "duration": 72.7999999821186
+        },
+        {
+          "name": "http://127.0.0.1:4273/app.js",
+          "bytes": 30486,
+          "duration": 36.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/desk-canonical-margin-extended.webp",
+          "bytes": 2534282,
+          "duration": 69.80000001192093
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/open-concept.webp",
+          "bytes": 208020,
+          "duration": 30.400000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/closed-concept.webp",
+          "bytes": 166130,
+          "duration": 27.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-SemiBold.woff2",
+          "bytes": 69688,
+          "duration": 39.69999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/IBMPlexSans-Regular.woff2",
+          "bytes": 65380,
+          "duration": 35.39999997615814
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/fonts/Inter-Variable.ttf",
+          "bytes": 876876,
+          "duration": 41.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/portfolio-data.js",
+          "bytes": 25132,
+          "duration": 10.700000017881393
+        },
+        {
+          "name": "http://127.0.0.1:4273/github-pages-data.js",
+          "bytes": 3924,
+          "duration": 9.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/technical-case-studies.js",
+          "bytes": 66816,
+          "duration": 13.300000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/layers.json",
+          "bytes": 2887,
+          "duration": 4.200000017881393
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/favicon.svg",
+          "bytes": 524,
+          "duration": 7.700000017881393
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/phone.webp",
+          "bytes": 51320,
+          "duration": 7.799999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/camera.webp",
+          "bytes": 65654,
+          "duration": 7.800000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id.webp",
+          "bytes": 45266,
+          "duration": 7.800000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/id-raised.webp",
+          "bytes": 45858,
+          "duration": 7.799999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder.webp",
+          "bytes": 52090,
+          "duration": 7.799999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/folder-raised.webp",
+          "bytes": 52298,
+          "duration": 7.800000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/idea.webp",
+          "bytes": 37874,
+          "duration": 15.300000011920929
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3a/swatch.webp",
+          "bytes": 57066,
+          "duration": 15.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/peripheral-interactions.js",
+          "bytes": 4813,
+          "duration": 7.0999999940395355
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/layers.json",
+          "bytes": 1564,
+          "duration": 3.699999988079071
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil-bed.webp",
+          "bytes": 27632,
+          "duration": 9.199999988079071
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pencil.webp",
+          "bytes": 44468,
+          "duration": 9.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen-bed.webp",
+          "bytes": 6114,
+          "duration": 9.199999988079071
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/pen.webp",
+          "bytes": 16984,
+          "duration": 9.5
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb-bed.webp",
+          "bytes": 6474,
+          "duration": 9.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/usb.webp",
+          "bytes": 18046,
+          "duration": 9.799999982118607
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left-bed.webp",
+          "bytes": 3608,
+          "duration": 16.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-left.webp",
+          "bytes": 11984,
+          "duration": 16.19999998807907
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right-bed.webp",
+          "bytes": 3122,
+          "duration": 18.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4273/assets/scenes/phase3b/clip-right.webp",
+          "bytes": 10712,
+          "duration": 18.30000001192093
+        }
+      ]
+    }
+  }
+]

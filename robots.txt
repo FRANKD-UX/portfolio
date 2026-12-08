@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /portfolio/
+Sitemap: https://frankd-ux.github.io/portfolio/sitemap.xml

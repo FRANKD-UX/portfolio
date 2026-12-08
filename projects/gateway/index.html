@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="../../">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="ASP.NET Core 8 application services, external API clients and EF Core persistence for enterprise integration and workflow orchestration.">
+  <meta name="theme-color" content="#131317" />
+  <title>IntegrationGateway.Api — Enterprise Systems Integration &amp; Orchestration — Frank Ndlovu</title>
+  <link rel="canonical" href="https://frankd-ux.github.io/portfolio/projects/gateway/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="IntegrationGateway.Api — Enterprise Systems Integration &amp; Orchestration — Frank Ndlovu" />
+  <meta property="og:description" content="ASP.NET Core 8 application services, external API clients and EF Core persistence for enterprise integration and workflow orchestration." />
+  <meta property="og:url" content="https://frankd-ux.github.io/portfolio/projects/gateway/" />
+  <meta property="og:image" content="https://frankd-ux.github.io/portfolio/assets/social-preview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Frank Ndlovu","jobTitle":"Software Developer & DevOps Engineer","url":"https://frankd-ux.github.io/portfolio/","sameAs":["https://github.com/FRANKD-UX"]}</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="modulepreload" href="portfolio-data.js" />
+  <link rel="modulepreload" href="technical-case-studies.js" />
+  <link rel="modulepreload" href="evolution-data.js" />
+  <link rel="modulepreload" href="archive-data.js" />
+  <link rel="modulepreload" href="github-pages-data.js" />
+  <link rel="modulepreload" href="modules/scene.js" />
+  <link rel="modulepreload" href="modules/artwork.js" />
+  <link rel="modulepreload" href="modules/motion.js" />
+  <link rel="modulepreload" href="modules/dialog.js" />
+  <link rel="modulepreload" href="modules/menu.js" />
+  <link rel="modulepreload" href="modules/presentation.js" />
+  <link rel="modulepreload" href="modules/profile.js" />
+  <link rel="modulepreload" href="modules/project.js" />
+  <link rel="modulepreload" href="modules/gallery.js" />
+  <link rel="modulepreload" href="modules/router.js" />
+  <link rel="modulepreload" href="modules/lab.js" />
+  <link rel="modulepreload" href="modules/utils.js" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="concept.css" />
+  <link rel="stylesheet" href="transitions.css" />
+  <link rel="stylesheet" href="phase2.css" />
+  <link rel="stylesheet" href="phase3a.css" />
+  <link rel="stylesheet" href="phase3b.css" />
+  <link rel="stylesheet" href="phase3c.css" />
+  <link rel="stylesheet" href="technical-content.css" />
+  <link rel="stylesheet" href="evolution.css" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"IntegrationGateway.Api — Enterprise Systems Integration & Orchestration","description":"ASP.NET Core 8 application services, external API clients and EF Core persistence for enterprise integration and workflow orchestration.","url":"https://frankd-ux.github.io/portfolio/projects/gateway/","creator":{"@type":"Person","name":"Frank Ndlovu"},"creativeWorkStatus":"Private enterprise project"}</script><noscript><style>.project-entry .stage,.project-entry .discovery-nav{display:none}.project-entry{overflow:auto;height:auto}.static-summary{position:relative;z-index:2}</style></noscript></head>
+<body class="artwork-pending scene-pending project-entry"><article role="main" id="staticSummary" class="static-summary"><a href="./">Frank Ndlovu — portfolio</a><h1>IntegrationGateway.Api — Enterprise Systems Integration &amp; Orchestration</h1><p>Private enterprise project</p><p>ASP.NET Core 8 application services, external API clients and EF Core persistence for enterprise integration and workflow orchestration.</p><h2>Problem</h2><p>Business systems often expose different APIs, identity mechanisms and unreliable operational conditions.</p><h2>My contribution</h2><p>My work covered backend integration endpoints and application contracts, external API authentication, persistence, configuration and operational diagnostics. The CV independently supports enterprise integration work involving Zoho Desk, Acumatica, Microsoft Graph, Microsoft 365 and SharePoint. Boomerang supplies a concrete orchestration example inside this API boundary.</p><h2>Result and limitations</h2><p>A production-oriented integration engineering case study. No internal source code or private endpoints are included.</p><h2>Evidence</h2><p>Implementation described by Frank from his engineering work; the employer retains the GitLab repositories. The CV corroborates the broader responsibilities. Source, current deployment state and employer test records were not available for this portfolio audit.</p><h2>Technology</h2><p>ASP.NET Core 8 · Dependency injection · REST / DTOs · EF Core · SQL Server · OAuth 2.0 · GitLab CI/CD · IIS</p><img src="assets/technical/gateway.svg" alt="Logical application responsibilities, not separate microservices. Connector deployment coverage is not independently verified." width="1000" height="600"><section><h2>Business problem and system context</h2><p>Enterprise applications need to exchange data across SaaS, ERP, collaboration, telephony and monitoring systems with different contracts and identities. An internal application API can centralize those integration responsibilities without being a commercial API management product or a generic reverse proxy.</p><p>IntegrationGateway.Api contains REST boundaries, application services and external service clients. Dependency injection connects those responsibilities. DTOs and normalization keep vendor payload shapes from becoming the internal workflow contract; SQL Server and EF Core support the persistence needed by application behaviour.</p></section><section><h2>My engineering contribution</h2><p>My work covered backend integration endpoints and application contracts, external API authentication, persistence, configuration and operational diagnostics. The CV independently supports enterprise integration work involving Zoho Desk, Acumatica, Microsoft Graph, Microsoft 365 and SharePoint. Boomerang supplies a concrete orchestration example inside this API boundary.</p></section><section><h2>Core implementation and integration contracts</h2><p>REST requests enter validation and authorization before application services coordinate internal work and external clients. OAuth token acquisition and refresh belong to the external access boundary. Enterprise user identity and service-to-service vendor credentials have separate responsibilities.</p><p>Zoho Desk supports ticket ingestion and workflow synchronization. Acumatica adds ERP integration context; Microsoft Graph provides the Microsoft 365 and SharePoint access surface. The supplied account also identifies 3CX and Zabbix integration work. This portfolio does not invent endpoint inventories, synchronization schedules or bidirectional guarantees for those connectors.</p><p>Connector coverage is not a production matrix: Zoho, ERP and Microsoft collaboration integration experience is supported by the CV; 3CX and Zabbix details rely on the implementation account and existing portfolio. Per-connector deployed versus proof-of-concept status is unverified. SmartOLT remains a separately labelled proposed/unverified connector rather than a completed service.</p></section><section><h2>Data model, security and failure boundaries</h2><p>Internal incident identifiers and persistent external ticket linkage support normalization and duplicate detection. EF Core migrations evolve the SQL Server schema alongside API contracts. Exact table definitions and database constraints are not published or inferred.</p><p>External API success and internal transaction success are different outcomes. An accepted vendor update must not be confused with an accepted internal transition. Diagnostics need enough context to locate token, contract, mapping or persistence failures while excluding credentials and private operational payloads.</p></section><section><h2>Reconciliation and state consistency</h2><p>A current-queue reconciliation complements webhook-driven ingestion. Bounded retrieval and status/department normalization compare external tickets with internal incident linkage. Missing or inconsistent records become repair candidates rather than unconditional writes.</p><p>Dry-run defaults, administrative authority, persistent correlation, repeatable duplicate handling, audit records and incomplete-scan protection constrain repair. Staging reads remain the default and lifecycle writes are isolated to designated test tickets. These are described engineering controls; exact implementation evidence and rate-limit handling are unavailable. See the Boomerang study for the full trade-off.</p></section><section><h2>DevOps and deployment</h2><p>The delivery context combines GitLab CI/CD, .NET build/publish, database migration handling and Windows IIS. Environment-specific settings configure identity, vendor services and persistence. Credentials and private environment addresses are intentionally absent from the public architecture.</p><p>Application publishing and deployment troubleshooting sit alongside API engineering: publish output needs required configuration, runner selection must match the target platform, and environment variables must resolve in the deployment context. The CV establishes staging-first delivery; no automatic production deployment is claimed.</p></section><section><h2>Testing, decisions and outcomes</h2><p>Service boundaries make vendor contract changes and internal workflow decisions easier to reason about separately. The integration application remains an enterprise application with orchestration responsibilities; the evidence does not establish a microservices topology.</p><p>Employer-held source and CI records were unavailable. No connector is labelled production solely because its name appears in the stack, and no test total or business metric is published. My integration and delivery responsibilities are distinguished from the full platform capabilities.</p></section><nav><a href="?view=selected">Selected work</a> · <a href="?view=projects">Category</a></nav></article>
+  <p id="artworkNotice" role="status" hidden data-dialog-background></p>
+  <main class="stage concept-stage" id="stage" aria-label="Frank Ndlovu’s interactive portfolio box">
+    <!-- The approved open desk persists in every state. Only a crop of the
+         original closed lid moves; all desk props remain in artwork coordinates. -->
+    <div class="scene-canvas" id="sceneCanvas">
+    <div class="concept-art concept-art--open" aria-hidden="true">
+      <img src="assets/scenes/delivery/open-labels-clean.webp" width="1672" height="941" alt="" draggable="false">
+      <img class="object-bed" src="assets/scenes/delivery/object-bed.webp" width="1672" height="941" alt="" draggable="false">
+      <div class="concept-portrait concept-portrait--open"><img src="assets/profile/frank-portrait.jpg" alt=""></div>
+    </div>
+
+    <nav class="nav concept-nav" aria-label="Main navigation">
+      <button class="nav__brand" id="homeBtn" type="button" aria-label="Frank Ndlovu — return to closed box"><span class="nav__dot"></span>Frank Ndlovu</button>
+      <div class="nav__right">
+        <button class="nav__link" type="button" data-open="about" aria-label="Open profile">Profile</button>
+        <div class="nav__projects">
+          <button class="nav__link" id="projectsToggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Open projects menu">Projects</button>
+          <div class="dropdown" id="navDropdown" role="menu">
+            <button type="button" role="menuitem" data-open="apps">Live Websites</button>
+            <button type="button" role="menuitem" data-open="projects">Apps &amp; Platforms</button>
+            <button type="button" role="menuitem" data-open="camera">Cloud &amp; DevOps</button>
+            <button type="button" role="menuitem" data-open="swatch">Security &amp; Integrations</button>
+            <button type="button" role="menuitem" data-open="brand">Ideas &amp; Ventures</button>
+          </div>
+        </div>
+        <button class="nav__link" type="button" data-open="contact" aria-label="Open contact information">Contact</button>
+      </div>
+    </nav>
+
+    <section class="scene-intro" aria-label="Professional introduction">
+      <div><h1>Frank Ndlovu <span>· Software Developer &amp; DevOps Engineer</span></h1><p>Built to create. Engineered to ship.</p></div>
+      <button type="button" data-open="selected">Selected work ↗</button>
+    </section>
+    <section class="box" id="box" aria-label="The interactive portfolio box">
+      <!-- Crop only the lid; its portrait shares the exact lid transform. -->
+      <div class="lid-motion" aria-hidden="true">
+      <div class="concept-lid-skin">
+        <div class="concept-portrait concept-portrait--closed"><img src="assets/profile/frank-portrait.jpg" alt=""></div>
+      </div>
+      </div>
+      <div class="objects" id="objects" inert>
+        <button class="object object--camera" type="button" data-open="apps" aria-label="View live websites"><span class="object__hint">Live Websites</span></button>
+        <button class="object object--phone" type="button" data-open="projects" aria-label="Explore apps and platforms"><span class="object__hint">Apps &amp; Platforms</span></button>
+        <button class="object object--id" type="button" data-open="about" aria-label="About Me — profile and credentials"><span class="object__hint">About Me</span></button>
+        <button class="object object--folder" type="button" data-open="camera" aria-label="Explore cloud and DevOps"><span class="object__hint">Cloud &amp; DevOps</span></button>
+        <button class="object object--swatch" type="button" data-open="swatch" aria-label="Explore security and integrations"><span class="object__hint">Security &amp; Integrations</span></button>
+        <button class="object object--idea" type="button" data-open="brand" aria-label="Explore ideas and ventures"><span class="object__hint">Ideas &amp; Ventures</span></button>
+      </div>
+      <button class="lid" id="lid" type="button" aria-label="Press to open Frank's portfolio box"><span class="sr-only">Press to open</span></button>
+    </section>
+
+    <button class="rebox" id="rebox" type="button">Close the box</button>
+    <span class="scene-caption">Frank Ndlovu · Interactive portfolio · 2026</span>
+    </div><!-- /.scene-canvas -->
+    <!-- Portrait UI uses real, visible category buttons; desktop hotspots are hidden. -->
+    <section class="portrait-ui" aria-label="Portfolio navigation on a small screen">
+      <div class="portrait-ui__top"><strong>Frank Ndlovu</strong><span>Software · Cloud · DevOps</span></div>
+      <button type="button" class="portrait-ui__open" id="portraitOpen" aria-label="Open portfolio box">Press to open</button>
+      <div class="portrait-ui__intro"><span>Portfolio · 2026</span><h1>Built to create.<br>Engineered to ship.</h1><p>Software Developer &amp; DevOps Engineer working across backend systems, cloud, enterprise integrations and security.</p><div class="portrait-ui__chips"><i>.NET / C#</i><i>Azure</i><i>DevOps</i><i>Integrations</i></div></div>
+      <div class="portrait-shortcuts"><button type="button" data-open="selected">Selected work ↗</button><button type="button" data-open="contact">Contact</button></div>
+      <div class="portrait-ui__actions" id="portraitActions">
+        <p>Choose what to explore</p>
+        <button data-open="about" type="button">Profile &amp; Credentials</button>
+        <button data-open="apps" type="button">Live Websites</button>
+        <button data-open="projects" type="button">Apps &amp; Platforms</button>
+        <button data-open="camera" type="button">Cloud &amp; DevOps</button>
+        <button data-open="swatch" type="button">Security &amp; Integrations</button>
+        <button data-open="brand" type="button">Ideas &amp; Ventures</button>
+      </div>
+      <button type="button" class="portrait-ui__close" id="portraitClose">Close the box</button>
+    </section>
+  </main>
+  <nav class="discovery-nav" aria-label="Explore portfolio" data-dialog-background>
+    <button type="button" id="discoverToggle" aria-expanded="false" aria-controls="discoveryLinks">Explore</button><div id="discoveryLinks">
+    <button type="button" data-open="selected">Selected work</button><button type="button" data-open="lab">Engineering lab</button><button type="button" data-open="archive">Project archive</button>
+    <label>Motion <select id="motionChoice"><option value="system">System</option><option value="reduce">Reduced</option></select></label>
+  </div></nav>
+  <nav aria-label="Static project navigation" data-dialog-background><a class="static-access" href="projects/">Project index</a></nav>
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <button type="button" class="overlay__scrim" id="scrim" tabindex="-1" aria-label="Close overlay"></button>
+    <div class="modal-host" id="modalHost" role="dialog" aria-modal="true" tabindex="-1" aria-label="Portfolio details"></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><style>html,body{overflow:auto}.stage,.discovery-nav{display:none}</style><article class="static-summary"><h1>Frank Ndlovu</h1><p>Software Developer &amp; DevOps Engineer. Built to create. Engineered to ship.</p><h2>Selected work</h2><ul><li><a href="projects/sheai-global-academy/">SHE.AI Global Academy</a></li><li><a href="projects/azure-foundry-lab/">Azure Foundry Lab</a></li><li><a href="projects/light-house/">Light House</a></li><li><a href="projects/ai-cloud-automation/">AI Cloud Automation</a></li><li><a href="projects/botha-copo-attorneys/">Botha Copo Attorneys</a></li><li><a href="projects/frankacademy/">FrankAcademy</a></li><li><a href="assets/docs/Frank-Ndlovu-CV.pdf">Download approved CV</a></li></ul></article></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

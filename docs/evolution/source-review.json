@@ -1,0 +1,640 @@
+[
+  {
+    "path": "app.js",
+    "charactersRead": 30163,
+    "imports": [
+      "./portfolio-data.js",
+      "./github-pages-data.js"
+    ],
+    "selectors": 216,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "concept.css",
+    "charactersRead": 22354,
+    "imports": [],
+    "selectors": 206,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "docs/visual-stabilization/baseline-source/app.js",
+    "charactersRead": 22134,
+    "imports": [
+      "./portfolio-data.js",
+      "./github-pages-data.js"
+    ],
+    "selectors": 170,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/baseline-source/concept.css",
+    "charactersRead": 22528,
+    "imports": [],
+    "selectors": 206,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/baseline-source/index.html",
+    "charactersRead": 7144,
+    "imports": [],
+    "selectors": 0,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/baseline-source/styles.css",
+    "charactersRead": 45692,
+    "imports": [],
+    "selectors": 564,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/baseline-source/transitions.css",
+    "charactersRead": 12216,
+    "imports": [],
+    "selectors": 39,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/app.js",
+    "charactersRead": 21967,
+    "imports": [
+      "./portfolio-data.js",
+      "./github-pages-data.js"
+    ],
+    "selectors": 170,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/concept.css",
+    "charactersRead": 22354,
+    "imports": [],
+    "selectors": 206,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/github-pages-data.js",
+    "charactersRead": 2848,
+    "imports": [],
+    "selectors": 4,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/index.html",
+    "charactersRead": 7144,
+    "imports": [],
+    "selectors": 0,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/portfolio-data.js",
+    "charactersRead": 22797,
+    "imports": [],
+    "selectors": 42,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/scripts/qa-visual-interactions.mjs",
+    "charactersRead": 6495,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises"
+    ],
+    "selectors": 41,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/scripts/qa-visual-stabilization.mjs",
+    "charactersRead": 2999,
+    "imports": [
+      "node:fs/promises"
+    ],
+    "selectors": 29,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/scripts/sync-github-pages.mjs",
+    "charactersRead": 6508,
+    "imports": [
+      "node:fs/promises",
+      "../github-pages-data.js",
+      "node:url",
+      "node:path"
+    ],
+    "selectors": 67,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/scripts/verify.mjs",
+    "charactersRead": 4250,
+    "imports": [
+      "node:fs/promises",
+      "node:url",
+      "node:path",
+      "../portfolio-data.js",
+      "../github-pages-data.js"
+    ],
+    "selectors": 36,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/server.mjs",
+    "charactersRead": 1118,
+    "imports": [
+      "node:http",
+      "node:fs/promises",
+      "node:path"
+    ],
+    "selectors": 10,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/styles.css",
+    "charactersRead": 45692,
+    "imports": [],
+    "selectors": 564,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/baseline-source/transitions.css",
+    "charactersRead": 12216,
+    "imports": [],
+    "selectors": 39,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/reference/dom.html",
+    "charactersRead": 141004,
+    "imports": [],
+    "selectors": 127,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2/reference/open-dom.html",
+    "charactersRead": 141107,
+    "imports": [],
+    "selectors": 127,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2-completion/baseline-source/app.js",
+    "charactersRead": 22020,
+    "imports": [
+      "./portfolio-data.js",
+      "./github-pages-data.js"
+    ],
+    "selectors": 170,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2-completion/baseline-source/phase2.css",
+    "charactersRead": 5651,
+    "imports": [],
+    "selectors": 31,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2-completion/baseline-source/qa-phase2-continuity.mjs",
+    "charactersRead": 5373,
+    "imports": [
+      "node:fs/promises",
+      "node:assert/strict",
+      "../portfolio-data.js",
+      "../github-pages-data.js"
+    ],
+    "selectors": 38,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2-completion/baseline-source/qa-phase2-layout.mjs",
+    "charactersRead": 2463,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises"
+    ],
+    "selectors": 17,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2-completion/baseline-source/qa-visual-interactions.mjs",
+    "charactersRead": 6655,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises"
+    ],
+    "selectors": 42,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2-completion/baseline-source/qa-visual-stabilization.mjs",
+    "charactersRead": 4989,
+    "imports": [
+      "node:fs/promises"
+    ],
+    "selectors": 65,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-2-completion/composition-measurement.mjs",
+    "charactersRead": 942,
+    "imports": [
+      "/tmp/portfolio-visual-tools/node_modules/playwright/index.mjs",
+      "node:fs/promises"
+    ],
+    "selectors": 11,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-3a/baseline-source/app.js",
+    "charactersRead": 22347,
+    "imports": [
+      "./portfolio-data.js",
+      "./github-pages-data.js"
+    ],
+    "selectors": 174,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-3a/baseline-source/concept.css",
+    "charactersRead": 22354,
+    "imports": [],
+    "selectors": 206,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-3a/baseline-source/github-pages-data.js",
+    "charactersRead": 2848,
+    "imports": [],
+    "selectors": 4,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-3a/baseline-source/index.html",
+    "charactersRead": 6997,
+    "imports": [],
+    "selectors": 0,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-3a/baseline-source/phase2.css",
+    "charactersRead": 6710,
+    "imports": [],
+    "selectors": 35,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-3a/baseline-source/portfolio-data.js",
+    "charactersRead": 22797,
+    "imports": [],
+    "selectors": 42,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-3a/baseline-source/scripts/qa-phase2-continuity.mjs",
+    "charactersRead": 5373,
+    "imports": [
+      "node:fs/promises",
+      "node:assert/strict",
+      "../portfolio-data.js",
+      "../github-pages-data.js"
+    ],
+    "selectors": 38,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-3a/baseline-source/scripts/qa-visual-interactions.mjs",
+    "charactersRead": 6655,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises"
+    ],
+    "selectors": 42,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-3a/baseline-source/styles.css",
+    "charactersRead": 45692,
+    "imports": [],
+    "selectors": 564,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-3a/baseline-source/transitions.css",
+    "charactersRead": 12216,
+    "imports": [],
+    "selectors": 39,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-5a/baseline-source/app.js",
+    "charactersRead": 25373,
+    "imports": [
+      "./portfolio-data.js",
+      "./github-pages-data.js"
+    ],
+    "selectors": 190,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-5a/baseline-source/index.html",
+    "charactersRead": 6613,
+    "imports": [],
+    "selectors": 0,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "docs/visual-stabilization/phase-5a/baseline-source/transitions.css",
+    "charactersRead": 12216,
+    "imports": [],
+    "selectors": 39,
+    "historicalSnapshot": true
+  },
+  {
+    "path": "github-pages-data.js",
+    "charactersRead": 3624,
+    "imports": [],
+    "selectors": 5,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "index.html",
+    "charactersRead": 6663,
+    "imports": [],
+    "selectors": 0,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "peripheral-interactions.js",
+    "charactersRead": 4513,
+    "imports": [],
+    "selectors": 30,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "phase2.css",
+    "charactersRead": 6710,
+    "imports": [],
+    "selectors": 35,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "phase3a.css",
+    "charactersRead": 5632,
+    "imports": [],
+    "selectors": 39,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "phase3b.css",
+    "charactersRead": 567,
+    "imports": [],
+    "selectors": 6,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "phase3c.css",
+    "charactersRead": 13707,
+    "imports": [],
+    "selectors": 154,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "portfolio-data.js",
+    "charactersRead": 24776,
+    "imports": [
+      "./technical-case-studies.js"
+    ],
+    "selectors": 40,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/capture-site-thumbnails.mjs",
+    "charactersRead": 3300,
+    "imports": [
+      "../github-pages-data.js",
+      "node:fs/promises",
+      "node:path",
+      "node:url"
+    ],
+    "selectors": 33,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/check-technical-content.mjs",
+    "charactersRead": 2197,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises",
+      "../portfolio-data.js",
+      "../github-pages-data.js"
+    ],
+    "selectors": 5,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/generate-technical-diagrams.mjs",
+    "charactersRead": 16014,
+    "imports": [
+      "node:fs/promises",
+      "../portfolio-data.js"
+    ],
+    "selectors": 18,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/qa-phase2-completion.mjs",
+    "charactersRead": 4746,
+    "imports": [
+      "node:assert",
+      "node:fs/promises"
+    ],
+    "selectors": 50,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/qa-phase2-continuity.mjs",
+    "charactersRead": 5788,
+    "imports": [
+      "node:fs/promises",
+      "node:assert/strict",
+      "../portfolio-data.js",
+      "../github-pages-data.js"
+    ],
+    "selectors": 40,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/qa-phase2-layout.mjs",
+    "charactersRead": 2463,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises"
+    ],
+    "selectors": 17,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/qa-phase3a.mjs",
+    "charactersRead": 7457,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises"
+    ],
+    "selectors": 49,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/qa-phase3b.mjs",
+    "charactersRead": 6418,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises",
+      "node:child_process"
+    ],
+    "selectors": 53,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/qa-phase3c.mjs",
+    "charactersRead": 6019,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises",
+      "../portfolio-data.js"
+    ],
+    "selectors": 37,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/qa-phase5a.mjs",
+    "charactersRead": 9094,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises"
+    ],
+    "selectors": 64,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/qa-technical-case-studies.mjs",
+    "charactersRead": 7736,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises",
+      "../portfolio-data.js",
+      "../github-pages-data.js"
+    ],
+    "selectors": 37,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/qa-technical-diagrams.mjs",
+    "charactersRead": 1383,
+    "imports": [
+      "node:fs/promises"
+    ],
+    "selectors": 15,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/qa-visual-interactions.mjs",
+    "charactersRead": 6790,
+    "imports": [
+      "node:assert/strict",
+      "node:fs/promises"
+    ],
+    "selectors": 42,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/qa-visual-stabilization.mjs",
+    "charactersRead": 4989,
+    "imports": [
+      "node:fs/promises"
+    ],
+    "selectors": 65,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/record-phase3a.mjs",
+    "charactersRead": 1750,
+    "imports": [
+      "node:fs/promises"
+    ],
+    "selectors": 22,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/record-phase5a.mjs",
+    "charactersRead": 2030,
+    "imports": [
+      "node:fs/promises",
+      "node:child_process"
+    ],
+    "selectors": 17,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/sync-github-pages.mjs",
+    "charactersRead": 6811,
+    "imports": [
+      "node:fs/promises",
+      "../github-pages-data.js",
+      "node:url",
+      "node:path"
+    ],
+    "selectors": 68,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "scripts/verify.mjs",
+    "charactersRead": 5985,
+    "imports": [
+      "node:fs/promises",
+      "node:url",
+      "node:path",
+      "../portfolio-data.js",
+      "../github-pages-data.js"
+    ],
+    "selectors": 43,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "server.mjs",
+    "charactersRead": 1118,
+    "imports": [
+      "node:http",
+      "node:fs/promises",
+      "node:path"
+    ],
+    "selectors": 10,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "styles.css",
+    "charactersRead": 45692,
+    "imports": [],
+    "selectors": 564,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "technical-case-studies.js",
+    "charactersRead": 66420,
+    "imports": [],
+    "selectors": 40,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "technical-content.css",
+    "charactersRead": 2661,
+    "imports": [],
+    "selectors": 35,
+    "historicalSnapshot": false
+  },
+  {
+    "path": "transitions.css",
+    "charactersRead": 13153,
+    "imports": [],
+    "selectors": 51,
+    "historicalSnapshot": false
+  }
+]

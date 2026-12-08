@@ -1,0 +1,170 @@
+[
+  {
+    "id": "sheai-global-academy",
+    "url": "https://frankd-ux.github.io/sheai-global-academy/",
+    "checkedAt": "2026-12-08T16:57:44.308Z",
+    "captures": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/sheai-global-academy-desktop.jpg",
+        "title": "The future belongs to her. | SHE.AI Global Women’s AI Academy",
+        "httpStatus": 200,
+        "finalUrl": "https://frankd-ux.github.io/sheai-global-academy/",
+        "errors": []
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/sheai-global-academy-mobile.jpg",
+        "title": "The future belongs to her. | SHE.AI Global Women’s AI Academy",
+        "httpStatus": 200,
+        "finalUrl": "https://frankd-ux.github.io/sheai-global-academy/",
+        "errors": []
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "botha-copo-attorneys",
+    "url": "https://frankd-ux.github.io/botha-copo-attorneys/",
+    "checkedAt": "2026-12-08T16:57:51.231Z",
+    "captures": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/botha-copo-attorneys-desktop.jpg",
+        "title": "Botha Copo Attorneys — Property Law, Conveyancing, Wills & Estates",
+        "httpStatus": 200,
+        "finalUrl": "https://frankd-ux.github.io/botha-copo-attorneys/",
+        "errors": []
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/botha-copo-attorneys-mobile.jpg",
+        "title": "Botha Copo Attorneys — Property Law, Conveyancing, Wills & Estates",
+        "httpStatus": 200,
+        "finalUrl": "https://frankd-ux.github.io/botha-copo-attorneys/",
+        "errors": []
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "nomanova",
+    "url": "https://nomanova.vercel.app/",
+    "checkedAt": "2026-12-08T16:57:58.803Z",
+    "captures": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/nomanova-desktop.jpg",
+        "title": "NOMANOVA",
+        "httpStatus": 200,
+        "finalUrl": "https://nomanova.vercel.app/",
+        "errors": []
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/nomanova-mobile.jpg",
+        "title": "NOMANOVA",
+        "httpStatus": 200,
+        "finalUrl": "https://nomanova.vercel.app/",
+        "errors": []
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "ubuntu-quest",
+    "url": "https://frankd-ux.github.io/Ubuntu-Quest/",
+    "checkedAt": "2026-12-08T16:58:08.479Z",
+    "captures": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/ubuntu-quest-desktop.jpg",
+        "title": "Ubuntu Quest | Software, Cloud, Security & Digital Services",
+        "httpStatus": 200,
+        "finalUrl": "https://frankd-ux.github.io/Ubuntu-Quest/",
+        "errors": []
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/ubuntu-quest-mobile.jpg",
+        "title": "Ubuntu Quest | Software, Cloud, Security & Digital Services",
+        "httpStatus": 200,
+        "finalUrl": "https://frankd-ux.github.io/Ubuntu-Quest/",
+        "errors": []
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "fatu-ed",
+    "url": "https://frankd-ux.github.io/fatu-ed/",
+    "checkedAt": "2026-12-08T16:58:15.499Z",
+    "captures": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/fatu-ed-desktop.jpg",
+        "title": "Your Vision. Our Creativity. Your Future.",
+        "httpStatus": 200,
+        "finalUrl": "https://fatued.co.za/",
+        "errors": []
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/fatu-ed-mobile.jpg",
+        "title": "Your Vision. Our Creativity. Your Future.",
+        "httpStatus": 200,
+        "finalUrl": "https://fatued.co.za/",
+        "errors": []
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "maximo-security",
+    "url": "https://frankd-ux.github.io/Maximo-security-website/",
+    "checkedAt": "2026-12-08T16:58:22.819Z",
+    "captures": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/maximo-security-desktop.jpg",
+        "title": "Maximo Security | Protecting What Matters Most",
+        "httpStatus": 200,
+        "finalUrl": "https://frankd-ux.github.io/Maximo-security-website/",
+        "errors": []
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/maximo-security-mobile.jpg",
+        "title": "Maximo Security | Protecting What Matters Most",
+        "httpStatus": 200,
+        "finalUrl": "https://frankd-ux.github.io/Maximo-security-website/",
+        "errors": []
+      }
+    ],
+    "verified": true
+  }
+]

@@ -1,0 +1,1929 @@
+{
+  "checkedAt": "2026-12-08",
+  "publicRepositories": 79,
+  "withheldPotentiallySensitive": 6,
+  "pagination": "per_page=100, gh --paginate, completed final page",
+  "reviews": [
+    {
+      "repository": "-Frankcode-Startup",
+      "revision": "612910ee6c499d267e033315c131c8cb01f5722d",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 1,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "-python-generators-0x00",
+      "revision": "49b7120a4cc160b9f0f448efa6dc1c8e4a240ec0",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 10,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "0x0C-python-almost_a_circle",
+      "revision": null,
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 0,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Empty or unavailable source tree",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "0x1C-makefiles",
+      "revision": "6f55d52b12fcd5e9e50711094812327d2f6e33ba",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 3,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "1-Million-Devs-Hackathon-Build-your-potfolio",
+      "revision": "1f8babc797e1044232aa8f60bf4c539af6dec2a2",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 10,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "ai-cloud-infrastructure-automation",
+      "revision": "ad26f35f22fdd6033240a92f32b565b13572d55f",
+      "category": "Cloud infrastructure and DevOps",
+      "decision": "Selected case study",
+      "reason": "Source and engineering narrative support professional relevance; runtime limits disclosed.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 14,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": [
+          "docs/architecture/reference-architecture.md"
+        ]
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Cloud infrastructure and DevOps",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Source and engineering narrative support professional relevance; runtime limits disclosed."
+      }
+    },
+    {
+      "repository": "airbnb-clone-project",
+      "revision": "b09fd9101e63473ee11501f90babb39fb0688322",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 1,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "AirBnB_clone",
+      "revision": "862f95a70ea4820441b7213b2fa0b20f1404e5e0",
+      "category": "Computer science foundations and coursework",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 45,
+        "testPaths": [
+          "tests/__pycache__/test_console.cpython-38.pyc",
+          "tests/test_console.py",
+          "tests/test_models/.test_user.py.swp",
+          "tests/test_models/__init__.py",
+          "tests/test_models/__pycache__/__init__.cpython-38.pyc",
+          "tests/test_models/__pycache__/test_amenity.cpython-38.pyc",
+          "tests/test_models/__pycache__/test_base_model.cpython-38.pyc",
+          "tests/test_models/__pycache__/test_city.cpython-38.pyc"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "AirBnB_clone_v2",
+      "revision": "f9fa562c1ca499b9551feb7fc5b89575c91821da",
+      "category": "Computer science foundations and coursework",
+      "decision": "Exclude fork",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 106,
+        "testPaths": [
+          "tests/__pycache__/test_console.cpython-38.pyc",
+          "tests/test_console.py",
+          "tests/test_models/__init__.py",
+          "tests/test_models/__pycache__/__init__.cpython-38.pyc",
+          "tests/test_models/__pycache__/test_amenity.cpython-38.pyc",
+          "tests/test_models/__pycache__/test_base_model.cpython-38.pyc",
+          "tests/test_models/__pycache__/test_city.cpython-38.pyc",
+          "tests/test_models/__pycache__/test_place.cpython-38.pyc"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "alx-airbnb-database",
+      "revision": "5b09591e1bb7cf0ebb39030e0849691ff00fe386",
+      "category": "Computer science foundations and coursework",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 7,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "alx-backend",
+      "revision": "7728915fc4b409349aa357cb3faf6aa65d4e7f73",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 841,
+        "testPaths": [
+          "0x03-queuing_system_in_js/redis-6.0.10/8-job.test.js",
+          "0x03-queuing_system_in_js/redis-6.0.10/deps/hiredis/test.c",
+          "0x03-queuing_system_in_js/redis-6.0.10/deps/hiredis/test.sh",
+          "0x03-queuing_system_in_js/redis-6.0.10/deps/jemalloc/msvc/projects/vc2015/test_threads/test_threads.vcxproj",
+          "0x03-queuing_system_in_js/redis-6.0.10/deps/jemalloc/msvc/projects/vc2015/test_threads/test_threads.vcxproj.filters",
+          "0x03-queuing_system_in_js/redis-6.0.10/deps/jemalloc/msvc/projects/vc2017/test_threads/test_threads.vcxproj",
+          "0x03-queuing_system_in_js/redis-6.0.10/deps/jemalloc/msvc/projects/vc2017/test_threads/test_threads.vcxproj.filters",
+          "0x03-queuing_system_in_js/redis-6.0.10/deps/jemalloc/msvc/test_threads/test_threads.cpp"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "alx-backend-javascript",
+      "revision": "0db5d4cfe63e04f6ab5cee69da3005d25049e5d5",
+      "category": "Computer science foundations and coursework",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 70,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "alx-backend-python",
+      "revision": "3b23506a4df300afec36ada8f89119446e5e0371",
+      "category": "Computer science foundations and coursework",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 30,
+        "testPaths": [
+          "0x03-Unittests_and_integration_tests/test_client.py",
+          "0x03-Unittests_and_integration_tests/test_utils.py"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "alx-backend-storage",
+      "revision": "481a7349504527a0389e8df18a97e665bc23a7fa",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 54,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "alx-backend-user-data",
+      "revision": "9e3cd07f9bda4a9477d0493b1d8af2c4264918fa",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 28,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "alx-files_manager",
+      "revision": "3ca6ec4f1690db0db8c259b4c1e63e430b12ea37",
+      "category": "Computer science foundations and coursework",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 15,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "alx-higher_level_programming",
+      "revision": "bd94ee0cee7f1a42401c934cbc1be64ba2afa63a",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 389,
+        "testPaths": [
+          "0x07-python-test_driven_development/tests/0-add_integer.txt",
+          "0x07-python-test_driven_development/tests/101-lazy_matrix_mul.txt",
+          "0x07-python-test_driven_development/tests/2-matrix_divided.txt",
+          "0x07-python-test_driven_development/tests/3-say_my_name.txt",
+          "0x07-python-test_driven_development/tests/4-print_square.txt",
+          "0x07-python-test_driven_development/tests/5-text_indentation.txt",
+          "0x07-python-test_driven_development/tests/6-max_integer_test.py",
+          "0x0A-python-inheritance/tests/1-my_list.txt"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "alx-interview",
+      "revision": "68fec686c32466831b41eff2bdae31bb4dbb1bbe",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 24,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "alx-low_level_programming",
+      "revision": "c1a438e5a417551a426dfed0b7c075e5f61d734d",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 598,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "alx-pre_course",
+      "revision": "7e750ef7631df7b5bfcdf3e8803598e258500040",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 9,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "alx-system_engineering-devops",
+      "revision": "043ccd013d9959577d64959e2f1c25806c24b2be",
+      "category": "Computer science foundations and coursework",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 182,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "Analyzing-Data-with-Pandas-and-Visualizing-Results-with-Matplotlib",
+      "revision": "00aa0581787fbfb9c5c252324e264622377e9f99",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 2,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "Async-Weather-News-Dashboard",
+      "revision": "2277c5b502ff505a7a72cb0f43f314f505b2a95b",
+      "category": "Backend engineering and APIs",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 15,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Backend engineering and APIs",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "Azure-Foundry-Agentic-Engineering-Lab",
+      "revision": "b2f2857e58c9b9a965faa484dcb4a8fbaaf7db59",
+      "category": "AI and agentic engineering",
+      "decision": "Selected case study",
+      "reason": "Source and engineering narrative support professional relevance; runtime limits disclosed.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 9,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "AI and agentic engineering",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Source and engineering narrative support professional relevance; runtime limits disclosed."
+      }
+    },
+    {
+      "repository": "binary_trees",
+      "revision": "a1a52232229a5b8468ba0ba6cf1d2c6b7036b18c",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 1,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "botha-copo-attorneys",
+      "revision": "dd5781dd04b397abda766e3bd205fbc6861765e0",
+      "category": "Websites and digital experiences",
+      "decision": "Selected case study",
+      "reason": "Source and engineering narrative support professional relevance; runtime limits disclosed.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 88,
+        "testPaths": [],
+        "workflows": [
+          ".github/workflows/deploy.yml"
+        ],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Websites and digital experiences",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Source and engineering narrative support professional relevance; runtime limits disclosed."
+      }
+    },
+    {
+      "repository": "bowhle-project",
+      "revision": "13ee1f525a46747914a90be163af70dc6c9b3d2b",
+      "category": "Backend engineering and APIs",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 155,
+        "testPaths": [
+          "Backend/myapp/tests.py",
+          "frontend/src/App.test.js",
+          "frontend/src/components/pages/homepage/Testimonials/Testimonials.css",
+          "frontend/src/components/pages/homepage/Testimonials/Testimonials.js"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Named backend contribution in README; frontend attributed to collaborator",
+        "businessRelevance": "Backend engineering and APIs",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "Chatbot",
+      "revision": "e6262fa25132046c43ff7cde5320b3b6a044791f",
+      "category": "Independent products",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 182,
+        "testPaths": [
+          "homework_app_fullstack/homework_app/test/widget_test.dart",
+          "homework_app_fullstack/homework_app/test_flutter_app.sh"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Independent products",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "Code-tribe-final-project-",
+      "revision": "5e99140d28823d8df6fcf7a2a77d638934d4ab98",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 19,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "Codetribe-Javascript-Bootcamp-Tasks-1",
+      "revision": "6d10cc40ffcab0885d79cf3ea020dfff0589b4c7",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 4,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "Codetribe-TS-Task1",
+      "revision": "397c06a97a14c4085cb574c333def997fa3c18d2",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 26,
+        "testPaths": [
+          "tulok-streaming/src/App.test.tsx"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "codetribe-ts-task2",
+      "revision": "3be65064118e5d0ffd694c85682369412f8d87c2",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 20,
+        "testPaths": [
+          "src/App.test.tsx"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "Codetribe_task2-week1",
+      "revision": "4cbbf7129c7e9fc6b234ca86ace822bf1b4c53c3",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 4,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "COVID-19-Global-Data-Tracker-Project",
+      "revision": "f3cd3b8cd17ec70673509f29581271af1e4792c1",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 2,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "fatu-ed",
+      "revision": "7fed7c0ef006b08206f1d71991792d06e63eb6a8",
+      "category": "Websites and digital experiences",
+      "decision": "Gallery and case study",
+      "reason": "Source and engineering narrative support professional relevance; runtime limits disclosed.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 142,
+        "testPaths": [],
+        "workflows": [
+          ".github/workflows/pages.yml"
+        ],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Websites and digital experiences",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Source and engineering narrative support professional relevance; runtime limits disclosed."
+      }
+    },
+    {
+      "repository": "File-Handling-and-Exception-Handling-Assignment-PLP",
+      "revision": "0d83b394dd5af6600f3bb07e11d431be7784d7b2",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 2,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "FNB-appoftheyear-yearbook",
+      "revision": "a1e97cfb504482aea16ec5c353dea9c79fb9eedc",
+      "category": "Experimental projects",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 21,
+        "testPaths": [
+          "yearbook2025/src/App.test.tsx"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "Frankcode.github.io",
+      "revision": "0fbc2531855e851784b81214bc4179227ee4a266",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 10,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "library-api",
+      "revision": "876c486939a723f24d8a06572b0115fe71a299a7",
+      "category": "Backend engineering and APIs",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 16,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Backend engineering and APIs",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "Library-Management-System-PostgreSQL-",
+      "revision": null,
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 0,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Empty or unavailable source tree",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "light-house",
+      "revision": "cc82f5044288f9a35894b06c9d8b08efa228b13f",
+      "category": "Independent products",
+      "decision": "Selected case study",
+      "reason": "Source and engineering narrative support professional relevance; runtime limits disclosed.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 98,
+        "testPaths": [
+          "docs/testing/regression-matrix.md",
+          "docs/testing/strategy.md",
+          "tests/unit/app.test.tsx",
+          "tests/unit/foundation.test.ts",
+          "tests/unit/resolver.test.ts",
+          "tests/unit/theme.test.tsx"
+        ],
+        "workflows": [
+          ".github/workflows/ci.yml"
+        ],
+        "architecturalPaths": [
+          "docs/adr/ADR-0001-atlassian-forge-as-the-application-platform.md",
+          "docs/adr/ADR-0002-typescript-only-implementation.md",
+          "docs/adr/ADR-0003-forge-native-persistence.md",
+          "docs/adr/ADR-0004-installation-and-isp-tenant-isolation.md",
+          "docs/adr/ADR-0005-monitoring-adapter-architecture.md",
+          "docs/adr/ADR-0006-webhook-authentication.md",
+          "docs/adr/ADR-0007-asynchronous-incident-processing.md",
+          "docs/adr/ADR-0008-idempotency-and-failure-reconciliation.md"
+        ]
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Independent products",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Source and engineering narrative support professional relevance; runtime limits disclosed."
+      }
+    },
+    {
+      "repository": "Maximo-security-website",
+      "revision": "37259e7f801e6c8487982fb206605d68e6fbbe15",
+      "category": "Websites and digital experiences",
+      "decision": "Gallery and case study",
+      "reason": "Source and engineering narrative support professional relevance; runtime limits disclosed.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 22,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Websites and digital experiences",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Source and engineering narrative support professional relevance; runtime limits disclosed."
+      }
+    },
+    {
+      "repository": "mentorship-app",
+      "revision": "22208e38e67b8c52dfddc6df5417f675d79b8bb2",
+      "category": "Experimental projects",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 22,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "monty",
+      "revision": "ea7fcbfd45f2790c6af1561b6c6cf421bc20a480",
+      "category": "Computer science foundations and coursework",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 9,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "My-portfolio",
+      "revision": "1da48bc76fed91f056d9e73ffd0ac7af2c319b3c",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 2,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "NGO-site-",
+      "revision": "a1550534f791a970b62791722f4935edd9ad592e",
+      "category": "Experimental projects",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 76,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "Node.js-Task-1-Simple-Server-Mock-Media-Server",
+      "revision": "2c8e1a3b93b61b3da59484ffac17d62ab63b5c16",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 2,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "Nomanova",
+      "revision": "711fd0cba08dc1d9e080c466c35d31c011cc12af",
+      "category": "Websites and digital experiences",
+      "decision": "Gallery and case study",
+      "reason": "Source and engineering narrative support professional relevance; runtime limits disclosed.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 50,
+        "testPaths": [
+          "assets/images/testimonial-graphics.png"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Websites and digital experiences",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Source and engineering narrative support professional relevance; runtime limits disclosed."
+      }
+    },
+    {
+      "repository": "PLP-Intro-to-Python-Assignment",
+      "revision": "46dedf74ae450cc3ba125b3de0bbbcd6275e55db",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 1,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "PLP-OOP-Assignment",
+      "revision": "621682bad943da0e913733aaab646deafa8297b0",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 2,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "PLP-python-Week-3-Assignment",
+      "revision": "2035bc7a792c280ffdaa964e0a7ffb8b04467c99",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 2,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "PLP-python-Week-Two-Assignment",
+      "revision": "f4f550b4e5116cafa626d19591edd6c2b5e7927b",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 2,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "PLP-Week-8-Assignment",
+      "revision": "d18e5bc69cca6c9bf1f1d616687cb205fbadbc71",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 2,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "portfolio",
+      "revision": "a50d700d83429d4c7a50d4f3510a7f2a9bc85fb5",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 107,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "Portfolio-Project-Blog-post",
+      "revision": "0d7dea2b8b47fd8c58f5dee4e2350d668671d8f9",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 2,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "printf",
+      "revision": "8ffcb11aa9b90a828a8fe552ac8e1e7dd743d117",
+      "category": "Computer science foundations and coursework",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 14,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "python-caculator",
+      "revision": "7fbec57b9936fabcea5acdedbb9cdac738c875d4",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 2,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "Python-Monsters",
+      "revision": "1b15724635ef11e84dd719c6c30240c053348d82",
+      "category": "Experimental projects",
+      "decision": "Exclude fork",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 183,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "Quantum-Cloud-game-",
+      "revision": null,
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 0,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Empty or unavailable source tree",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "red-python-scripts",
+      "revision": "736f55cad24f1ac2e5cbbb1d83c71d568b2d6023",
+      "category": "Experimental projects",
+      "decision": "Exclude fork",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 23,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "RegiPoint",
+      "revision": "58aaa89e0ff54a1b635756e48e2ebb8d1e9e544e",
+      "category": "Independent products",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 12,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Independent products",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "RSA-Factoring-Challenge",
+      "revision": "db499ad8237e649a9a4031dae7d855f445e86397",
+      "category": "Computer science foundations and coursework",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 7,
+        "testPaths": [
+          "tests/test00"
+        ],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "sheai-global-academy",
+      "revision": "871d3a45f43a08c7f34f268d5e7ec205d49aa495",
+      "category": "Websites and digital experiences",
+      "decision": "Selected case study",
+      "reason": "Source and engineering narrative support professional relevance; runtime limits disclosed.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 700,
+        "testPaths": [
+          "scripts/deployment.test.mjs",
+          "scripts/production-html.test.mjs",
+          "src/data/curriculum.test.ts",
+          "src/data/metadata.test.ts",
+          "src/data/phase31.test.ts",
+          "src/lib/recommend.test.ts",
+          "tests/phase2.spec.ts",
+          "tests/phase3.spec.ts"
+        ],
+        "workflows": [],
+        "architecturalPaths": [
+          "docs/FRONTEND-ARCHITECTURE.md"
+        ]
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Websites and digital experiences",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "Test source present; not executed",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Source and engineering narrative support professional relevance; runtime limits disclosed."
+      }
+    },
+    {
+      "repository": "Shopping-List-REST-API",
+      "revision": "a954dd62f88333df117c3658f8d5d6e8087d128d",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 1,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "simple_shell",
+      "revision": "704f10d04e53520457e91d9977c15f4c343f70b8",
+      "category": "Computer science foundations and coursework",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 25,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "sorting_algorithms",
+      "revision": "a896375164dc67084d791c855aa1a841363f4e63",
+      "category": "Computer science foundations and coursework",
+      "decision": "Secondary archive",
+      "reason": "Learning value or inspectable implementation; maturity and contribution require bounded claims.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 32,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Learning value or inspectable implementation; maturity and contribution require bounded claims."
+      }
+    },
+    {
+      "repository": "Task-2-card-game",
+      "revision": "89b13e80cf8b15dfea92c7658765acf802430f57",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 4,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "tribel-frontend",
+      "revision": "0cc1aba0ae1b119c58d957a85c5765baee61ec09",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 1,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "Ubuntu-Quest",
+      "revision": "052b92da4cb9110704b6574ae4352638488d01ee",
+      "category": "Websites and digital experiences",
+      "decision": "Gallery and case study",
+      "reason": "Source and engineering narrative support professional relevance; runtime limits disclosed.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 135,
+        "testPaths": [],
+        "workflows": [
+          ".github/workflows/pages.yml"
+        ],
+        "architecturalPaths": [
+          "public/assets/icons/system-architecture.svg"
+        ]
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Websites and digital experiences",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Source and engineering narrative support professional relevance; runtime limits disclosed."
+      }
+    },
+    {
+      "repository": "VS-code-projects",
+      "revision": "7c9af9a247d07ea7fa021b591934895bcbf2ee48",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 17,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "WEB-design-landingpage",
+      "revision": "981b4ced071e59c30e7123dcfbe6d5d98ef2f049",
+      "category": "Experimental projects",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": false,
+        "sourcePaths": 4,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Experimental projects",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "No usable root README",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "Pages declared; availability tested separately",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "wireframing",
+      "revision": "c8bfaa7bc7b25f1c72cd227b9b4d1bf2f60933a6",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 1,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    },
+    {
+      "repository": "zero_day",
+      "revision": "818a46f82a9da9e25a89a96166cf243c4a5b9be7",
+      "category": "Computer science foundations and coursework",
+      "decision": "Historical / insufficient evidence",
+      "reason": "Attribution, maturity or relevance does not yet justify selected-work publication.",
+      "evidence": {
+        "readme": true,
+        "sourcePaths": 11,
+        "testPaths": [],
+        "workflows": [],
+        "architecturalPaths": []
+      },
+      "assessment": {
+        "complexity": "Inspect source boundaries; counts alone are not ranking evidence",
+        "originalContribution": "Owner repository; sole authorship unverified",
+        "businessRelevance": "Computer science foundations and coursework",
+        "maturity": "Source inspected; runtime not acceptance-tested",
+        "documentation": "README available; assertions not independently verified",
+        "testing": "No test evidence established",
+        "security": "No current security certification; sensitive candidates withheld",
+        "deployment": "No verified deployment",
+        "professionalRelevance": "Attribution, maturity or relevance does not yet justify selected-work publication."
+      }
+    }
+  ]
+}

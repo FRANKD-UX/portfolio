@@ -1,0 +1,32 @@
+[
+  {
+    "original": "assets/scenes/desk-canonical-margin-extended.webp",
+    "derivative": "assets/scenes/delivery/desk-canonical-margin-extended.webp",
+    "dimensions": [
+      3000,
+      1401
+    ],
+    "sourceBytes": 2533982,
+    "deliveryBytes": 331914
+  },
+  {
+    "original": "assets/scenes/phase3a/open-labels-clean.webp",
+    "derivative": "assets/scenes/delivery/open-labels-clean.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sourceBytes": 901756,
+    "deliveryBytes": 199940
+  },
+  {
+    "original": "assets/scenes/phase3a/object-bed.webp",
+    "derivative": "assets/scenes/delivery/object-bed.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sourceBytes": 679970,
+    "deliveryBytes": 146334
+  }
+]

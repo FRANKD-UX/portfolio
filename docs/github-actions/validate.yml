@@ -1,0 +1,36 @@
+name: Portfolio validation
+on:
+  push:
+    branches-ignore: [gh-pages]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run lint && npm run format:check && npm run check && npm run test:sync
+      - run: npm run build && npm run validate:output
+      - run: git diff --exit-code -- projects sitemap.xml robots.txt 404.html .nojekyll
+      - run: npm test
+        env:
+          CI: 'true'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: portfolio-validation
+          path: |
+            playwright-report/
+            test-results/
+            dist/
+          retention-days: 7
