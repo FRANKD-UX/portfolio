@@ -204,13 +204,13 @@
     "repo": "Nomanova",
     "id": "nomanova",
     "category": "Websites and digital experiences",
-    "deploymentURL": "https://nomanova.vercel.app/",
+    "deploymentURL": "https://nomanova.co.za/",
     "source": "https://github.com/FRANKD-UX/Nomanova",
     "revision": "711fd0cba08dc1d9e080c466c35d31c011cc12af",
     "checkedAt": "2026-12-08T17:45:06.864Z",
     "visibility": "public",
     "deployment": {
-      "url": "https://nomanova.vercel.app/",
+      "url": "https://nomanova.co.za/",
       "checkedAt": "2026-12-08T17:45:06.864Z",
       "reachable": true,
       "lastSuccessfulAt": "2026-12-08T17:45:06.864Z"

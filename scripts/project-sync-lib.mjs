@@ -69,7 +69,7 @@ export async function collectMetadata({
       const url = new URL(entry.deploymentURL);
       if (
         url.protocol !== "https:" ||
-        !["frankd-ux.github.io", "nomanova.vercel.app"].includes(url.hostname)
+        !["frankd-ux.github.io", "nomanova.co.za"].includes(url.hostname)
       )
         throw Error("Deployment URL outside publication hosts");
       try {

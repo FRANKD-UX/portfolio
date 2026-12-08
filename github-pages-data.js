@@ -37,7 +37,7 @@ export const LIVE_PAGES = [
     "repo": "Nomanova",
     "name": "Nomanova",
     "description": "Training and professional-development website with in-house courses covering safety, leadership, project management and business skills.",
-    "url": "https://nomanova.vercel.app/",
+    "url": "https://nomanova.co.za/",
     "source": "https://github.com/FRANKD-UX/Nomanova",
     "language": "HTML / CSS / JavaScript / Bootstrap",
     "platform": "Vercel",
