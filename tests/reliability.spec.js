@@ -42,6 +42,12 @@ for (const failure of ["manifest", "image", "malformed", "timeout"])
     );
     await page.goto("/");
     await expect(page.locator("#artworkNotice")).toBeVisible();
+    await page.locator("#lid").click();
+    await expect(page.locator("#box")).toHaveAttribute(
+      "data-lid-state",
+      "open",
+      { timeout: 5000 },
+    );
     for (const key of [
       "contact",
       "about",
@@ -58,26 +64,8 @@ for (const failure of ["manifest", "image", "malformed", "timeout"])
       await expect(page.getByRole("dialog")).toBeVisible();
       await page.keyboard.press("Escape");
     }
-    await page.locator("#lid").click();
-    await expect(page.locator("#box")).toHaveAttribute(
-      "data-lid-state",
-      "open",
-      { timeout: 5000 },
-    );
     expect(errors).toEqual([]);
   });
-test("dropdown keyboard semantics", async ({ page }) => {
-  await page.goto("/");
-  await page.locator("#projectsToggle").focus();
-  await page.keyboard.press("ArrowDown");
-  await expect(page.getByRole("menuitem").first()).toBeFocused();
-  await page.keyboard.press("End");
-  await expect(page.getByRole("menuitem").last()).toBeFocused();
-  await page.keyboard.press("Home");
-  await expect(page.getByRole("menuitem").first()).toBeFocused();
-  await page.keyboard.press("Escape");
-  await expect(page.locator("#projectsToggle")).toBeFocused();
-});
 test("reduced motion settles lid instantly and rapid actions remain stable", async ({
   page,
 }) => {
@@ -183,21 +171,57 @@ test("normal opening and closing are guarded during repeated interaction", async
   await expect(page.locator("#lid")).toBeEnabled();
 });
 
-test("short portrait close button is not covered by discovery", async ({
+test("short portrait suitcase links keep the close button clear", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 320, height: 568 });
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/");
   await page.locator("#portraitOpen").click();
+  await page.locator('.portrait-ui__actions [data-open="lab"]').click();
+  await expect(page.getByRole("dialog")).toHaveAccessibleName(
+    "Agentic engineering workflow",
+  );
+  await page.keyboard.press("Escape");
   await page.locator("#portraitClose").click();
   await expect(page.locator("#box")).toHaveAttribute(
     "data-lid-state",
     "closed",
   );
-  await page.locator("#discoverToggle").click();
-  await page.locator('.discovery-nav [data-open="lab"]').click();
-  await expect(page.getByRole("dialog")).toHaveAccessibleName(
-    "Agentic engineering workflow",
-  );
+  await expect(page.locator(".portrait-ui__actions")).toBeHidden();
 });
+
+for (const [width, height] of [
+  [1440, 900],
+  [1024, 768],
+  [390, 844],
+])
+  test(`project shortcuts stay inside the open suitcase at ${width}`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height });
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto("/");
+    const mobile = await page.evaluate(() => window.__stageView.mobile);
+    const shortcuts = page.locator(
+      mobile ? ".portrait-ui__actions" : ".suitcase-links",
+    );
+    await expect(
+      page.locator(
+        ".discovery-nav, .static-access, .scene-intro, .portrait-shortcuts",
+      ),
+    ).toHaveCount(0);
+    await expect(shortcuts.locator('[data-open="selected"]')).toBeDisabled();
+    await page.locator(mobile ? "#portraitOpen" : "#lid").click();
+    for (const key of ["selected", "lab", "archive"]) {
+      await shortcuts.locator(`[data-open="${key}"]`).click();
+      await expect(page.getByRole("dialog")).toBeVisible();
+      await page.keyboard.press("Escape");
+    }
+    await page.locator(mobile ? "#portraitClose" : "#rebox").click();
+    await expect(page.locator("#box")).toHaveAttribute(
+      "data-lid-state",
+      "closed",
+    );
+    await expect(shortcuts.locator('[data-open="selected"]')).toBeDisabled();
+  });

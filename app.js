@@ -9,13 +9,7 @@ import { ARCHIVE_REPOSITORIES } from "./archive-data.js";
 import { SELECTED_IDS } from "./evolution-data.js";
 import { createDialog } from "./modules/dialog.js";
 import { loadArtwork, artworkFallback } from "./modules/artwork.js";
-import {
-  reducedMotion,
-  motionQuery,
-  setMotion,
-  motionChoice,
-} from "./modules/motion.js";
-import { enhanceMenu } from "./modules/menu.js";
+import { reducedMotion, motionQuery, setMotion } from "./modules/motion.js";
 import { PROFILE, CATEGORIES, PROJECTS } from "./portfolio-data.js";
 import { LIVE_PAGES } from "./github-pages-data.js";
 
@@ -44,22 +38,7 @@ let toastTimer;
 const scene = initScene({ hideModal, isModalOpen: () => !!currentView });
 const { objects, portraitActions } = scene;
 
-const navWrap = $(".nav__projects");
-const toggle = $("#projectsToggle");
-function closeDropdown() {
-  navWrap.classList.remove("is-active");
-  toggle.setAttribute("aria-expanded", "false");
-}
-toggle.addEventListener("click", (e) => {
-  e.stopPropagation();
-  const now = navWrap.classList.toggle("is-active");
-  toggle.setAttribute("aria-expanded", String(now));
-});
-document.addEventListener("click", (e) => {
-  if (!navWrap.contains(e.target)) closeDropdown();
-});
-
-enhanceMenu(navWrap, toggle, closeDropdown);
+$("#projectsToggle").addEventListener("click", () => scene.openBox());
 
 const itemById = new Map(PROJECTS.map((p) => [p.id, p]));
 const livePageById = new Map(LIVE_PAGES.map((p) => [p.id, p]));
@@ -153,7 +132,6 @@ const router = createRouter({
 });
 function showModal(key) {
   if (!key) return;
-  closeDropdown();
   const active = document.activeElement;
   if (currentView && host.contains(active)) {
     const attr = ["data-view", "data-case", "data-live"].find((name) =>
@@ -194,7 +172,6 @@ $("#scrim").addEventListener("click", hideModal);
 host.addEventListener("change", (e) => {
   if (e.target.matches("[data-motion]")) {
     setMotion(e.target.value);
-    $("#motionChoice").value = motionChoice();
   } else handleLab(e, host);
 });
 host.addEventListener("click", (e) => {
@@ -219,13 +196,10 @@ host.addEventListener("click", (e) => {
 addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     if (currentView) hideModal();
-    else closeDropdown();
   }
 });
 // Scene imagery is self-contained; no invisible 3D trinkets are rendered.
 
-$("#motionChoice").value = motionChoice();
-$("#motionChoice").addEventListener("change", (e) => setMotion(e.target.value));
 document.querySelector("#staticSummary")?.remove();
 router.start();
 // Start optional artwork only after every essential handler is registered.
@@ -233,18 +207,4 @@ loadArtwork().catch(artworkFallback);
 const sceneImage = document.querySelector(".concept-art--open > img");
 sceneImage.addEventListener("error", () => {
   if (!document.body.classList.contains("artwork-fallback")) artworkFallback();
-});
-
-const discoveryToggle = $("#discoverToggle");
-discoveryToggle.addEventListener("click", () => {
-  const expanded = discoveryToggle.getAttribute("aria-expanded") !== "true";
-  discoveryToggle.setAttribute("aria-expanded", String(expanded));
-  discoveryToggle.closest("nav").classList.toggle("is-expanded", expanded);
-});
-discoveryToggle.closest("nav").addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && !currentView) {
-    discoveryToggle.setAttribute("aria-expanded", "false");
-    discoveryToggle.closest("nav").classList.remove("is-expanded");
-    discoveryToggle.focus();
-  }
 });

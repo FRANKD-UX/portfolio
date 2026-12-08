@@ -19,13 +19,16 @@ for (const width of [320, 1440])
 test("initial visible H1 and motion preference persist", async ({ page }) => {
   await page.goto("/");
   await expect(page.locator("h1:visible")).toHaveCount(1);
-  await page.locator("#motionChoice").selectOption("reduce");
+  await page.locator('[data-open="about"]').first().click();
+  await page.locator("[data-motion]").selectOption("reduce");
   await page.reload();
   await expect(page.locator("html")).toHaveClass(/reduce-motion/);
 });
 test("dialog restores the actual originating control", async ({ page }) => {
   await page.goto("/");
-  const origin = page.locator('.discovery-nav [data-open="selected"]');
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.locator("#lid").click();
+  const origin = page.locator('.suitcase-links [data-open="selected"]');
   await origin.click();
   await page.keyboard.press("Escape");
   await expect(origin).toBeFocused();
@@ -38,8 +41,10 @@ test("navigation remains available while artwork request is stalled", async ({
     pending = r;
   });
   await page.goto("/", { waitUntil: "domcontentloaded" });
-  await page.locator('.discovery-nav [data-open="selected"]').click();
-  await expect(page.getByRole("dialog")).toHaveAccessibleName("Selected work");
+  await page.locator('[data-open="contact"]').first().click();
+  await expect(page.getByRole("dialog")).toHaveAccessibleName(
+    "You've got mail.",
+  );
   await pending.abort();
 });
 test("normal animation cannot steal focus from a newly opened dialog", async ({
@@ -51,8 +56,10 @@ test("normal animation cannot steal focus from a newly opened dialog", async ({
     "data-lid-state",
     "opening",
   );
-  await page.locator('.discovery-nav [data-open="selected"]').click();
-  await expect(page.getByRole("dialog")).toHaveAccessibleName("Selected work");
+  await page.locator('[data-open="contact"]').first().click();
+  await expect(page.getByRole("dialog")).toHaveAccessibleName(
+    "You've got mail.",
+  );
   await expect(page.locator("#box")).toHaveAttribute("data-lid-state", "open", {
     timeout: 5000,
   });
@@ -90,14 +97,13 @@ test("closed and opened homepage semantics are accessible", async ({
   expect(audit.violations).toEqual([]);
 });
 
-test("closing a menu-originated dialog restores the Projects toggle", async ({
+test("navbar Projects opens the suitcase before project navigation", async ({
   page,
 }) => {
   await page.goto("/");
   await page.locator("#projectsToggle").focus();
-  await page.keyboard.press("ArrowDown");
   await page.keyboard.press("Enter");
-  await expect(page.getByRole("dialog")).toBeVisible();
-  await page.keyboard.press("Escape");
-  await expect(page.locator("#projectsToggle")).toBeFocused();
+  await expect(page.locator("#box")).toHaveAttribute("data-lid-state", "open");
+  await expect(page.getByRole("dialog")).not.toBeVisible();
+  await expect(page.locator(".objects .object").first()).toBeFocused();
 });

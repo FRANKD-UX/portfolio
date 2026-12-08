@@ -67,121 +67,6 @@
 .concept-stage .dropdown {
   transition-property: opacity, transform;
 }
-.scene-intro {
-  position: absolute;
-  left: 416px;
-  top: 105px;
-  width: 870px;
-  z-index: 14;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  color: #fff;
-  user-select: text;
-}
-.scene-intro h1 {
-  font:
-    600 19px/1.4 Inter,
-    Arial,
-    sans-serif;
-  margin: 0;
-}
-.scene-intro h1 span {
-  font-size: 15px;
-  color: #c8c1c4;
-}
-.scene-intro p {
-  font:
-    14px/1.4 Inter,
-    Arial,
-    sans-serif;
-  margin: 3px 0;
-  color: #ffb48c;
-}
-.scene-intro button,
-.portrait-shortcuts button {
-  border: 1px solid #9b6a50;
-  background: #201c21;
-  color: #ffd0b5;
-  border-radius: 5px;
-  padding: 10px 14px;
-}
-.is-portrait .scene-intro {
-  display: none;
-}
-.portrait-shortcuts {
-  position: absolute;
-  top: 1120px;
-  left: 135px;
-  right: 135px;
-  display: flex;
-  gap: 25px;
-  justify-content: space-between;
-  pointer-events: auto;
-}
-.portrait-shortcuts button {
-  font-size: 38px !important;
-  padding: 18px 30px;
-}
-body.is-open .portrait-shortcuts {
-  top: 900px;
-}
-.concept-stage.is-portrait .portrait-ui__intro {
-  user-select: text;
-  pointer-events: auto;
-}
-.concept-stage.is-portrait .portrait-ui__intro h1 {
-  font:
-    600 74px/1.12 Inter,
-    Arial,
-    sans-serif;
-  margin: 30px 0 20px;
-  letter-spacing: -2px;
-}
-.discovery-nav {
-  position: fixed;
-  left: 50%;
-  bottom: 8px;
-  transform: translateX(-50%);
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  z-index: 21;
-  max-width: calc(100% - 16px);
-  border: 1px solid #766254;
-  border-radius: 8px;
-  padding: 3px;
-  background: #1c191ef5;
-  box-shadow: 0 3px 12px #0006;
-  color: #eee;
-  font-size: 12px;
-}
-.discovery-nav button {
-  border: 0;
-  background: transparent;
-  color: #f4e8e0;
-  padding: 9px 10px;
-  min-height: 36px;
-  white-space: nowrap;
-}
-.discovery-nav button:hover {
-  background: #49342a;
-  border-radius: 4px;
-}
-.discovery-nav label {
-  display: flex;
-  gap: 6px;
-  align-items: center;
-  padding: 0 7px;
-}
-.discovery-nav select {
-  font: inherit;
-  color: #fff;
-  background: #29232a;
-  border: 1px solid #9c7c67;
-  border-radius: 4px;
-  min-height: 32px;
-}
 .concept-stage .box.is-open .object .object__hint {
   opacity: 1;
   text-shadow:
@@ -191,38 +76,6 @@ body.is-open .portrait-shortcuts {
   border-radius: 4px;
   padding: 4px 7px;
   --label-color: #fff;
-}
-@media (max-width: 860px) and (orientation: portrait) {
-  .discovery-nav {
-    font-size: 11px;
-    gap: 0;
-    flex-wrap: wrap;
-    justify-content: center;
-    bottom: 4px;
-    width: max-content;
-  }
-  .discovery-nav button {
-    padding: 5px 8px;
-    min-height: 32px;
-  }
-  .discovery-nav label {
-    font-size: 11px;
-  }
-  .discovery-nav select {
-    min-height: 28px;
-  }
-  .discovery-nav label {
-    display: none;
-  }
-}
-.scene-intro {
-  color: #211c23;
-}
-.scene-intro h1 span {
-  color: #3c333c;
-}
-.scene-intro p {
-  color: #6a341d;
 }
 .website-screenshots {
   display: grid;
@@ -508,71 +361,9 @@ body.is-open::before {
 .device-row .live-status {
   color: #c9c2bd !important;
 }
-#discoveryLinks {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-#discoverToggle {
-  display: none;
-}
-@media (max-width: 860px) and (orientation: portrait) {
-  .discovery-nav {
-    left: auto;
-    right: 8px;
-    bottom: 5px;
-    transform: none;
-    width: auto;
-    max-width: calc(100% - 16px);
-  }
-  #discoverToggle {
-    display: block;
-    min-height: 40px;
-    min-width: 72px;
-    font-size: 12px;
-  }
-  #discoveryLinks {
-    display: none;
-  }
-  .discovery-nav.is-expanded #discoveryLinks {
-    display: flex;
-    position: absolute;
-    bottom: 49px;
-    right: 0;
-    width: 230px;
-    flex-direction: column;
-    align-items: stretch;
-    background: #211c22;
-    border: 1px solid #a9876c;
-    border-radius: 6px;
-    padding: 8px;
-  }
-  .discovery-nav.is-expanded #discoveryLinks button {
-    min-height: 44px;
-    text-align: left;
-    font-size: 14px;
-  }
-  .discovery-nav.is-expanded #discoveryLinks label {
-    display: flex;
-    font-size: 13px;
-    margin: 7px 0;
-  }
-}
 /* Reveal the scene only after its first coordinate fit, independent of artwork I/O. */
 .scene-pending .stage {
   visibility: hidden;
-}
-.static-access {
-  position: fixed;
-  bottom: 12px;
-  left: 12px;
-  z-index: 20;
-  background: #211c22e8;
-  color: #e6c9b7;
-  border: 1px solid #80634f;
-  border-radius: 4px;
-  padding: 7px 10px;
-  font-size: 11px;
 }
 .project-entry .static-summary {
   max-height: calc(100vh - 50px);
@@ -588,4 +379,149 @@ body.is-open::before {
     opacity: 1;
     transform: none;
   }
+}
+
+/* Keep the introduction on the laptop screen and discovery inside the tray. */
+.concept-stage .nav__identity {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 440px;
+  padding: 2px 0 6px;
+  background: #1b1820;
+  color: #f5f1f0;
+}
+.nav__identity h1 {
+  margin: 0;
+  font-size: 26px;
+}
+.concept-stage .nav__identity .nav__brand {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 0;
+  color: #f5f1f0 !important;
+  font-size: 26px;
+  line-height: 1.3;
+}
+.concept-stage .nav__identity .nav__dot {
+  opacity: 1;
+}
+.nav__identity p {
+  margin: 3px 0 0 26px;
+  font-size: 15px;
+  line-height: 1.3;
+}
+.nav__identity .nav__tagline {
+  color: #ffb48c;
+  font-size: 14px;
+}
+.suitcase-links {
+  position: absolute;
+  left: 480px;
+  top: 791px;
+  width: 710px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  pointer-events: auto;
+}
+.suitcase-links button {
+  min-height: 40px;
+  padding: 8px 18px;
+  border: 1px solid #80634f;
+  border-radius: 6px;
+  background: #211c22;
+  color: #ffd0b5;
+  font:
+    14px Inter,
+    Arial,
+    sans-serif;
+  cursor: pointer;
+}
+.suitcase-links button:hover {
+  background: #49342a;
+}
+.concept-stage.is-portrait .portrait-ui__top {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 12px;
+  top: 55px;
+  padding-bottom: 22px;
+}
+.portrait-ui__top h1 {
+  margin: 0;
+  font: 800 46px var(--display);
+}
+.portrait-ui__top p {
+  margin: 0;
+  font:
+    26px Inter,
+    Arial,
+    sans-serif;
+  color: #ffd0b5;
+}
+.concept-stage.is-portrait .portrait-ui__actions {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 26px;
+  border: 3px solid #62515a;
+  border-radius: 24px;
+  background: #211e26;
+  top: 960px;
+}
+body.is-open .concept-stage.is-portrait .portrait-ui__actions {
+  display: grid;
+}
+.portrait-ui__actions p {
+  grid-column: 1 / -1;
+}
+.concept-stage.is-portrait .portrait-ui__actions button {
+  font-size: 30px;
+}
+.concept-stage .nav {
+  height: 86px;
+  background: linear-gradient(110deg, #1b1820, #14121a);
+  border-bottom: 1px solid #655d69;
+}
+.concept-stage .nav__identity {
+  background: transparent;
+}
+.concept-stage .nav__right .nav__link {
+  top: 0;
+  height: 34px;
+  color: #f5f1f0 !important;
+}
+.concept-stage .nav__projects {
+  height: 34px;
+}
+.concept-stage .nav__projects .nav__link {
+  padding: 0;
+  height: 34px;
+}
+.suitcase-links {
+  visibility: hidden;
+}
+.box.is-open .suitcase-links {
+  visibility: visible;
+}
+
+.concept-stage .nav__right > .nav__link[data-open],
+.concept-stage #projectsToggle {
+  height: 34px;
+}
+
+.application-fallback {
+  display: none;
+}
+.scene-pending .application-fallback {
+  display: block;
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+}
+.application-fallback a {
+  color: #ffd0b5;
+  background: #211c22;
+  padding: 12px 16px;
+  border-radius: 6px;
 }

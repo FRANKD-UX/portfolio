@@ -1,7 +1,6 @@
 import { test, expect } from "@playwright/test";
 async function open(page, id) {
-  await page.goto("/");
-  await page.locator('[data-open="lab"]').click();
+  await page.goto("/?view=lab");
   if (id !== "agents") await page.locator(`[data-view="lab:${id}"]`).click();
 }
 test("agent throttling preserves boundary and permits sequential retry", async ({

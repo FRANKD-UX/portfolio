@@ -204,7 +204,13 @@ export function initScene({ hideModal, isModalOpen }) {
     const moveFocus =
       objects.contains(focused) ||
       portraitActions.contains(focused) ||
-      [lid, rebox, $("#portraitOpen"), $("#portraitClose")].includes(focused);
+      [
+        lid,
+        rebox,
+        $("#portraitOpen"),
+        $("#portraitClose"),
+        $("#projectsToggle"),
+      ].includes(focused);
     if (moveFocus) $("#homeBtn").focus({ preventScroll: true });
     setLidState(opening ? "opening" : "closing");
     // The wrapper is hidden only while open, never flashed at its resting pose:
@@ -223,7 +229,7 @@ export function initScene({ hideModal, isModalOpen }) {
           (opening
             ? portrait.matches
               ? $(".portrait-ui__actions button")
-              : rebox
+              : $(".objects .object")
             : portrait.matches
               ? $("#portraitOpen")
               : lid
@@ -273,6 +279,7 @@ export function initScene({ hideModal, isModalOpen }) {
     get animating() {
       return animating;
     },
+    openBox,
     closeBox,
   };
 }

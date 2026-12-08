@@ -55,27 +55,16 @@
     </div>
 
     <nav class="nav concept-nav" aria-label="Main navigation">
-      <button class="nav__brand" id="homeBtn" type="button" aria-label="Frank Ndlovu — return to closed box"><span class="nav__dot"></span>Frank Ndlovu</button>
+      <div class="nav__identity"><h1><button class="nav__brand" id="homeBtn" type="button" aria-label="Frank Ndlovu — return to closed box"><span class="nav__dot"></span>Frank Ndlovu</button></h1><p>Software Developer &amp; DevOps Engineer</p><p class="nav__tagline">Built to create. Engineered to ship.</p></div>
       <div class="nav__right">
         <button class="nav__link" type="button" data-open="about" aria-label="Open profile">Profile</button>
         <div class="nav__projects">
-          <button class="nav__link" id="projectsToggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Open projects menu">Projects</button>
-          <div class="dropdown" id="navDropdown" role="menu">
-            <button type="button" role="menuitem" data-open="apps">Live Websites</button>
-            <button type="button" role="menuitem" data-open="projects">Apps &amp; Platforms</button>
-            <button type="button" role="menuitem" data-open="camera">Cloud &amp; DevOps</button>
-            <button type="button" role="menuitem" data-open="swatch">Security &amp; Integrations</button>
-            <button type="button" role="menuitem" data-open="brand">Ideas &amp; Ventures</button>
-          </div>
+          <button class="nav__link" id="projectsToggle" type="button" aria-controls="objects" aria-label="Open suitcase to explore projects">Projects</button>
         </div>
         <button class="nav__link" type="button" data-open="contact" aria-label="Open contact information">Contact</button>
       </div>
     </nav>
 
-    <section class="scene-intro" aria-label="Professional introduction">
-      <div><h1>Frank Ndlovu <span>· Software Developer &amp; DevOps Engineer</span></h1><p>Built to create. Engineered to ship.</p></div>
-      <button type="button" data-open="selected">Selected work ↗</button>
-    </section>
     <section class="box" id="box" aria-label="The interactive portfolio box">
       <!-- Crop only the lid; its portrait shares the exact lid transform. -->
       <div class="lid-motion" aria-hidden="true">
@@ -90,6 +79,11 @@
         <button class="object object--folder" type="button" data-open="camera" aria-label="Explore cloud and DevOps"><span class="object__hint">Cloud &amp; DevOps</span></button>
         <button class="object object--swatch" type="button" data-open="swatch" aria-label="Explore security and integrations"><span class="object__hint">Security &amp; Integrations</span></button>
         <button class="object object--idea" type="button" data-open="brand" aria-label="Explore ideas and ventures"><span class="object__hint">Ideas &amp; Ventures</span></button>
+        <nav class="suitcase-links" aria-label="Explore portfolio inside the suitcase">
+          <button type="button" data-open="selected">Selected work</button>
+          <button type="button" data-open="lab">Engineering lab</button>
+          <button type="button" data-open="archive">Project archive</button>
+        </nav>
       </div>
       <button class="lid" id="lid" type="button" aria-label="Press to open Frank's portfolio box"><span class="sr-only">Press to open</span></button>
     </section>
@@ -99,12 +93,14 @@
     </div><!-- /.scene-canvas -->
     <!-- Portrait UI uses real, visible category buttons; desktop hotspots are hidden. -->
     <section class="portrait-ui" aria-label="Portfolio navigation on a small screen">
-      <div class="portrait-ui__top"><strong>Frank Ndlovu</strong><span>Software · Cloud · DevOps</span></div>
+      <div class="portrait-ui__top"><h1>Frank Ndlovu</h1><span>Software Developer &amp; DevOps Engineer</span><p>Built to create. Engineered to ship.</p></div>
       <button type="button" class="portrait-ui__open" id="portraitOpen" aria-label="Open portfolio box">Press to open</button>
-      <div class="portrait-ui__intro"><span>Portfolio · 2026</span><h1>Built to create.<br>Engineered to ship.</h1><p>Software Developer &amp; DevOps Engineer working across backend systems, cloud, enterprise integrations and security.</p><div class="portrait-ui__chips"><i>.NET / C#</i><i>Azure</i><i>DevOps</i><i>Integrations</i></div></div>
-      <div class="portrait-shortcuts"><button type="button" data-open="selected">Selected work ↗</button><button type="button" data-open="contact">Contact</button></div>
+      <div class="portrait-ui__intro"><span>Portfolio · 2026</span><h2>Software · Cloud · DevOps</h2><p>Software Developer &amp; DevOps Engineer working across backend systems, cloud, enterprise integrations and security.</p><div class="portrait-ui__chips"><i>.NET / C#</i><i>Azure</i><i>DevOps</i><i>Integrations</i></div></div>
       <div class="portrait-ui__actions" id="portraitActions">
-        <p>Choose what to explore</p>
+        <p>Inside the suitcase</p>
+        <button data-open="selected" type="button">Selected work</button>
+        <button data-open="lab" type="button">Engineering lab</button>
+        <button data-open="archive" type="button">Project archive</button>
         <button data-open="about" type="button">Profile &amp; Credentials</button>
         <button data-open="apps" type="button">Live Websites</button>
         <button data-open="projects" type="button">Apps &amp; Platforms</button>
@@ -115,18 +111,13 @@
       <button type="button" class="portrait-ui__close" id="portraitClose">Close the box</button>
     </section>
   </main>
-  <nav class="discovery-nav" aria-label="Explore portfolio" data-dialog-background>
-    <button type="button" id="discoverToggle" aria-expanded="false" aria-controls="discoveryLinks">Explore</button><div id="discoveryLinks">
-    <button type="button" data-open="selected">Selected work</button><button type="button" data-open="lab">Engineering lab</button><button type="button" data-open="archive">Project archive</button>
-    <label>Motion <select id="motionChoice"><option value="system">System</option><option value="reduce">Reduced</option></select></label>
-  </div></nav>
-  <nav aria-label="Static project navigation" data-dialog-background><a class="static-access" href="projects/">Project index</a></nav>
+  <nav class="application-fallback" aria-label="Portfolio recovery"><a href="projects/">Project index</a></nav>
   <div class="overlay" id="overlay" aria-hidden="true">
     <button type="button" class="overlay__scrim" id="scrim" tabindex="-1" aria-label="Close overlay"></button>
     <div class="modal-host" id="modalHost" role="dialog" aria-modal="true" tabindex="-1" aria-label="Portfolio details"></div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <noscript><style>html,body{overflow:auto}.stage,.discovery-nav{display:none}</style><article class="static-summary"><h1>Frank Ndlovu</h1><p>Software Developer &amp; DevOps Engineer. Built to create. Engineered to ship.</p><h2>Selected work</h2><ul><li><a href="projects/sheai-global-academy/">SHE.AI Global Academy</a></li><li><a href="projects/azure-foundry-lab/">Azure Foundry Lab</a></li><li><a href="projects/light-house/">Light House</a></li><li><a href="projects/ai-cloud-automation/">AI Cloud Automation</a></li><li><a href="projects/botha-copo-attorneys/">Botha Copo Attorneys</a></li><li><a href="projects/frankacademy/">FrankAcademy</a></li><li><a href="assets/docs/Frank-Ndlovu-CV.pdf">Download approved CV</a></li></ul></article></noscript>
+  <noscript><style>html,body{overflow:auto}.stage{display:none}</style><article class="static-summary"><h1>Frank Ndlovu</h1><p>Software Developer &amp; DevOps Engineer. Built to create. Engineered to ship.</p><h2>Selected work</h2><ul><li><a href="projects/sheai-global-academy/">SHE.AI Global Academy</a></li><li><a href="projects/azure-foundry-lab/">Azure Foundry Lab</a></li><li><a href="projects/light-house/">Light House</a></li><li><a href="projects/ai-cloud-automation/">AI Cloud Automation</a></li><li><a href="projects/botha-copo-attorneys/">Botha Copo Attorneys</a></li><li><a href="projects/frankacademy/">FrankAcademy</a></li><li><a href="assets/docs/Frank-Ndlovu-CV.pdf">Download approved CV</a></li></ul></article></noscript>
   <script type="module" src="app.js"></script>
 </body>
 </html>

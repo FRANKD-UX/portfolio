@@ -1,4 +1,4 @@
-/** Curated public website observations. Availability is dated, not a service guarantee. */
+/** Owner-reviewed website capture observations; HTTP availability is not functional acceptance. */
 export const LIVE_PAGES = [
   {
     "id": "sheai-global-academy",
@@ -73,11 +73,11 @@ export const LIVE_PAGES = [
     "source": "https://github.com/FRANKD-UX/Ubuntu-Quest",
     "language": "Next.js / TypeScript",
     "verified": true,
-    "checkedAt": "2026-12-08T16:58:08.479Z",
+    "checkedAt": "2026-12-08T21:12:06.765Z",
     "statusLabel": "Website reachable at capture time",
     "caseId": "ubuntu-quest",
     "accent": "#e67839",
-    "preview": "assets/previews/ubuntu-quest.svg",
+    "preview": "assets/previews/screenshots/ubuntu-quest-desktop.jpg",
     "screenshots": [
       {
         "device": "desktop",
