@@ -1,3 +1,4 @@
+import {reducedMotion} from './modules/motion.js';
 // Phase 3B: source-pixel silhouettes; never create decorative click targets.
 export async function initPeripheralDesk(stage, overlay) {
  const layers = await fetch('assets/scenes/phase3b/layers.json').then(r => {
@@ -29,7 +30,7 @@ export async function initPeripheralDesk(stage, overlay) {
  const fine = matchMedia('(any-hover: hover) and (any-pointer: fine)');
  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
  let pointer = null, frame = 0, previous = 0;
- const enabled = () => fine.matches && !reduced.matches && !document.hidden && !window.__stageView.mobile && overlay.getAttribute('aria-hidden') !== 'false';
+ const enabled = () => fine.matches && !reducedMotion() && !document.hidden && !window.__stageView.mobile && overlay.getAttribute('aria-hidden') !== 'false';
  const schedule = () => { if (!frame) frame = requestAnimationFrame(tick); };
  const reset = () => {
   pointer = null; cancelAnimationFrame(frame); frame = 0; previous = 0;
@@ -75,6 +76,7 @@ export async function initPeripheralDesk(stage, overlay) {
  window.addEventListener('blur', reset);
  window.addEventListener('resize', reset, {passive:true});
  document.addEventListener('visibilitychange', reset);
+ document.addEventListener('portfolio:motion', reset);
  fine.addEventListener('change', reset); reduced.addEventListener('change', reset);
  new MutationObserver(() => { if (!enabled()) reset(); }).observe(overlay, {attributes:true,attributeFilter:['aria-hidden']});
 }

@@ -1,0 +1,33 @@
+{
+  "name": "frank-ndlovu-portfolio-box",
+  "version": "8.4.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive illustrated developer portfolio with curated public deployments on GitHub Pages and Vercel.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node scripts/verify.mjs && node scripts/check-technical-content.mjs",
+    "sync:pages": "node scripts/sync-github-pages.mjs",
+    "test:case-studies": "playwright test tests/routing.spec.js",
+    "test:diagrams": "node scripts/check-technical-content.mjs",
+    "capture:thumbnails": "node scripts/capture-site-thumbnails.mjs",
+    "build": "node scripts/build.mjs",
+    "sync:projects": "node scripts/sync-projects.mjs",
+    "test": "playwright test",
+    "test:sync": "node --test tests/sync.test.mjs",
+    "test:update-visuals": "playwright test tests/visual.spec.js --update-snapshots",
+    "lint": "eslint app.js modules scripts/build.mjs scripts/project-sync-lib.mjs scripts/sync-projects.mjs tests/*.spec.js",
+    "format:check": "prettier --check app.js evolution-data.js evolution.css archive-data.js modules tests playwright.config.js scripts/build.mjs scripts/project-sync-lib.mjs scripts/sync-projects.mjs",
+    "validate:output": "node scripts/validate-output.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2"
+  }
+}

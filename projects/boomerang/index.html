@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="../../">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Angular and .NET workflow orchestration around Zoho Desk: backend-governed departmental handoffs, persistent incident linkage and guarded reconciliation.">
+  <meta name="theme-color" content="#131317" />
+  <title>Boomerang — Frank Ndlovu</title>
+  <link rel="canonical" href="https://frankd-ux.github.io/portfolio/projects/boomerang/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Boomerang — Frank Ndlovu" />
+  <meta property="og:description" content="Angular and .NET workflow orchestration around Zoho Desk: backend-governed departmental handoffs, persistent incident linkage and guarded reconciliation." />
+  <meta property="og:url" content="https://frankd-ux.github.io/portfolio/projects/boomerang/" />
+  <meta property="og:image" content="https://frankd-ux.github.io/portfolio/assets/social-preview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Frank Ndlovu","jobTitle":"Software Developer & DevOps Engineer","url":"https://frankd-ux.github.io/portfolio/","sameAs":["https://github.com/FRANKD-UX"]}</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="modulepreload" href="portfolio-data.js" />
+  <link rel="modulepreload" href="technical-case-studies.js" />
+  <link rel="modulepreload" href="evolution-data.js" />
+  <link rel="modulepreload" href="archive-data.js" />
+  <link rel="modulepreload" href="github-pages-data.js" />
+  <link rel="modulepreload" href="modules/scene.js" />
+  <link rel="modulepreload" href="modules/artwork.js" />
+  <link rel="modulepreload" href="modules/motion.js" />
+  <link rel="modulepreload" href="modules/dialog.js" />
+  <link rel="modulepreload" href="modules/menu.js" />
+  <link rel="modulepreload" href="modules/presentation.js" />
+  <link rel="modulepreload" href="modules/profile.js" />
+  <link rel="modulepreload" href="modules/project.js" />
+  <link rel="modulepreload" href="modules/gallery.js" />
+  <link rel="modulepreload" href="modules/router.js" />
+  <link rel="modulepreload" href="modules/lab.js" />
+  <link rel="modulepreload" href="modules/utils.js" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="concept.css" />
+  <link rel="stylesheet" href="transitions.css" />
+  <link rel="stylesheet" href="phase2.css" />
+  <link rel="stylesheet" href="phase3a.css" />
+  <link rel="stylesheet" href="phase3b.css" />
+  <link rel="stylesheet" href="phase3c.css" />
+  <link rel="stylesheet" href="technical-content.css" />
+  <link rel="stylesheet" href="evolution.css" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Boomerang","description":"Angular and .NET workflow orchestration around Zoho Desk: backend-governed departmental handoffs, persistent incident linkage and guarded reconciliation.","url":"https://frankd-ux.github.io/portfolio/projects/boomerang/","creator":{"@type":"Person","name":"Frank Ndlovu"},"creativeWorkStatus":"Private enterprise project"}</script><noscript><style>.project-entry .stage,.project-entry .discovery-nav{display:none}.project-entry{overflow:auto;height:auto}.static-summary{position:relative;z-index:2}</style></noscript></head>
+<body class="artwork-pending scene-pending project-entry"><article role="main" id="staticSummary" class="static-summary"><a href="./">Frank Ndlovu — portfolio</a><h1>Boomerang</h1><p>Private enterprise project</p><p>Angular and .NET workflow orchestration around Zoho Desk: backend-governed departmental handoffs, persistent incident linkage and guarded reconciliation.</p><h2>Problem</h2><p>Extend cross-department participation without licensing every internal participant as a support agent.</p><h2>My contribution</h2><p>My contribution covered Angular/API workflow behaviour, departmental handoffs, ticket-to-incident integration and operational consistency within the wider enterprise platform. This case study describes the system context needed to understand that work; it does not claim sole authorship of all platform components.</p><h2>Result and limitations</h2><p>Employer-held enterprise implementation described by the contributing developer.</p><h2>Evidence</h2><p>Implementation described by Frank from his engineering work; the employer retains the GitLab repositories. The CV corroborates the broader responsibilities. Source, current deployment state and employer test records were not available for this portfolio audit.</p><h2>Technology</h2><p>Angular · ASP.NET Core 8 · EF Core · SQL Server · Zoho Desk · IIS</p><img src="assets/technical/boomerang.svg" alt="Sanitized application boundaries from the implementation account. External ticket state and internal workflow state remain distinct." width="1000" height="600"><section><h2>Business problem and system context</h2><p>A customer ticket may need Accounts or Operations input even when those colleagues are not licensed support agents. Giving every participant a support seat couples internal collaboration to SaaS licensing. Boomerang provides a departmental participation layer while Support retains the customer-facing ticket relationship in Zoho Desk.</p><p>This is an extension of an existing enterprise system. IntegrationGateway.Api is the backend application boundary, not a newly invented gateway appliance or a separate microservice estate. The Angular interface presents internal work; application services own workflow decisions and EF Core persists internal state in SQL Server.</p></section><section><h2>My engineering contribution</h2><p>My contribution covered Angular/API workflow behaviour, departmental handoffs, ticket-to-incident integration and operational consistency within the wider enterprise platform. This case study describes the system context needed to understand that work; it does not claim sole authorship of all platform components.</p></section><section><h2>Core implementation: controlled departmental work</h2><p>Frontend actions represent requests to application services rather than permission to update a status directly. The backend checks the acting user, department, current workflow stage and required checklist evidence before permitting a transition. A successful button interaction is therefore not itself evidence that work has been accepted or completed.</p><p>Support Border Control acts as the intake and final validation boundary. Work routes into Accounts and Operations handoffs, where acceptance establishes responsibility and checklist validation precedes completion. Recall and correction reopen work that requires changes; resubmission sends corrected work through validation again. Return-to-Support brings departmental results back for final checks and eligible closure.</p><p>SLA tracking and operational dashboards must interpret the same persisted workflow records. A handoff should not appear complete on one screen while remaining actionable in another. Incident attachments belong to the incident context and need their linkage preserved through correction, recall and resubmission.</p></section><section><h2>Data model and persistence: two state models</h2><p>Zoho ticket state and Boomerang workflow state serve different purposes. A customer ticket can remain open while an internal department accepts or completes a task. Departmental completion is not automatically external ticket closure; Support validation determines when closure is eligible.</p><p>Persistent external ticket identifiers link internal incident records to the SaaS ticket. That linkage supports incident correlation, duplicate detection and later synchronization without relying on mutable subjects or display text. Internal workflow, SLA, audit and attachment context must remain associated with the incident when ownership or external department changes.</p><p>EF Core and SQL Server provide the internal persistence boundary. The narrative intentionally avoids invented entity names, schema constraints or transaction guarantees that cannot be checked against employer-held code.</p></section><section><h2>Security, identity and integration contracts</h2><p>A department-aware interface is only one access boundary. Application services validate transition authority and checklist requirements on the server. External Zoho access uses a separate OAuth-backed service identity; possession of that integration credential must not become end-user authority to perform arbitrary workflow transitions.</p><p>Webhook payloads and ticket API responses describe the external ticket. They need normalization into the incident model while preserving the external identifier. Department mappings and external statuses inform routing; they do not replace internal acceptance, completion or validation rules.</p></section><section><h2>Engineering challenge: reconciliation and guarded repair</h2><p>Webhook processing alone cannot establish cross-system consistency. A missed event, retry, configuration change or department transfer can leave a persisted incident behind the current SaaS ticket. An incoming event may also refer to a ticket already represented internally. Persistent linkage and duplicate detection are necessary even when the webhook endpoint succeeds.</p><p>The reconciliation work described for this project compares the current external queue with internal records using bounded ticket retrieval and normalized department/status values. It identifies missing or inconsistent linkage before considering a repair. Event-driven synchronization handles changes promptly; reconciliation provides a separate consistency check against the currently visible source.</p><p>The safe mutation policy is deliberately conservative: dry-run by default, administrative authorization for repair, guarded changes tied to persistent identifiers, repeatable handling of the same ticket and audit records for mutation. Incomplete scans must not be interpreted as proof that unobserved tickets were deleted or closed. A bounded scan offers controlled cost and scope; it cannot establish global completeness.</p><p>Staging remains read-only by default for external reconciliation. Any write-based lifecycle checks must be explicitly isolated to designated test tickets. These controls are part of the supplied engineering account; exact guard implementation, rate-limit behaviour and test results are not independently verified here. No assertion of exactly-once delivery or a cross-system distributed transaction is made.</p></section><section><h2>DevOps and deployment</h2><p>The delivery context is GitLab CI/CD, Angular validation, ASP.NET Core publish output, EF Core migrations and Windows IIS hosting. Application configuration, service credentials and database changes need to travel through controlled environment boundaries. The broader delivery study explains implemented staging automation and manual production controls; it does not imply unattended Boomerang production release.</p></section><section><h2>Testing and validation</h2><p>The employer retains the implementation and lifecycle suites. This portfolio does not reproduce their source or assert a verified test count. Reviewable validation concerns include denied transitions, checklist failure, recall/resubmit paths, duplicate ticket events, incomplete reconciliation scans and consistency between incident detail and operational dashboards. These concerns explain the engineering boundary rather than claim that this audit executed the employer tests.</p></section><section><h2>Engineering decisions, outcomes and implementation status</h2><p>Extending the existing API boundary keeps internal workflow orchestration close to application services and persistence. Keeping Zoho and Boomerang states distinct avoids forcing customer support statuses to encode every departmental action. Conservative repair trades automatic correction coverage for reviewability and protection against partial external reads.</p><p>The implementation enables internal participation without requiring every department member to act as a licensed Zoho support agent. No seat count, financial saving, throughput, uptime or performance improvement is asserted. Implementation is described by the contributing engineer; current production deployment and exact lifecycle evidence remain unverified.</p></section><nav><a href="?view=selected">Selected work</a> · <a href="?view=projects">Category</a></nav></article>
+  <p id="artworkNotice" role="status" hidden data-dialog-background></p>
+  <main class="stage concept-stage" id="stage" aria-label="Frank Ndlovu’s interactive portfolio box">
+    <!-- The approved open desk persists in every state. Only a crop of the
+         original closed lid moves; all desk props remain in artwork coordinates. -->
+    <div class="scene-canvas" id="sceneCanvas">
+    <div class="concept-art concept-art--open" aria-hidden="true">
+      <img src="assets/scenes/delivery/open-labels-clean.webp" width="1672" height="941" alt="" draggable="false">
+      <img class="object-bed" src="assets/scenes/delivery/object-bed.webp" width="1672" height="941" alt="" draggable="false">
+      <div class="concept-portrait concept-portrait--open"><img src="assets/profile/frank-portrait.jpg" alt=""></div>
+    </div>
+
+    <nav class="nav concept-nav" aria-label="Main navigation">
+      <button class="nav__brand" id="homeBtn" type="button" aria-label="Frank Ndlovu — return to closed box"><span class="nav__dot"></span>Frank Ndlovu</button>
+      <div class="nav__right">
+        <button class="nav__link" type="button" data-open="about" aria-label="Open profile">Profile</button>
+        <div class="nav__projects">
+          <button class="nav__link" id="projectsToggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Open projects menu">Projects</button>
+          <div class="dropdown" id="navDropdown" role="menu">
+            <button type="button" role="menuitem" data-open="apps">Live Websites</button>
+            <button type="button" role="menuitem" data-open="projects">Apps &amp; Platforms</button>
+            <button type="button" role="menuitem" data-open="camera">Cloud &amp; DevOps</button>
+            <button type="button" role="menuitem" data-open="swatch">Security &amp; Integrations</button>
+            <button type="button" role="menuitem" data-open="brand">Ideas &amp; Ventures</button>
+          </div>
+        </div>
+        <button class="nav__link" type="button" data-open="contact" aria-label="Open contact information">Contact</button>
+      </div>
+    </nav>
+
+    <section class="scene-intro" aria-label="Professional introduction">
+      <div><h1>Frank Ndlovu <span>· Software Developer &amp; DevOps Engineer</span></h1><p>Built to create. Engineered to ship.</p></div>
+      <button type="button" data-open="selected">Selected work ↗</button>
+    </section>
+    <section class="box" id="box" aria-label="The interactive portfolio box">
+      <!-- Crop only the lid; its portrait shares the exact lid transform. -->
+      <div class="lid-motion" aria-hidden="true">
+      <div class="concept-lid-skin">
+        <div class="concept-portrait concept-portrait--closed"><img src="assets/profile/frank-portrait.jpg" alt=""></div>
+      </div>
+      </div>
+      <div class="objects" id="objects" inert>
+        <button class="object object--camera" type="button" data-open="apps" aria-label="View live websites"><span class="object__hint">Live Websites</span></button>
+        <button class="object object--phone" type="button" data-open="projects" aria-label="Explore apps and platforms"><span class="object__hint">Apps &amp; Platforms</span></button>
+        <button class="object object--id" type="button" data-open="about" aria-label="About Me — profile and credentials"><span class="object__hint">About Me</span></button>
+        <button class="object object--folder" type="button" data-open="camera" aria-label="Explore cloud and DevOps"><span class="object__hint">Cloud &amp; DevOps</span></button>
+        <button class="object object--swatch" type="button" data-open="swatch" aria-label="Explore security and integrations"><span class="object__hint">Security &amp; Integrations</span></button>
+        <button class="object object--idea" type="button" data-open="brand" aria-label="Explore ideas and ventures"><span class="object__hint">Ideas &amp; Ventures</span></button>
+      </div>
+      <button class="lid" id="lid" type="button" aria-label="Press to open Frank's portfolio box"><span class="sr-only">Press to open</span></button>
+    </section>
+
+    <button class="rebox" id="rebox" type="button">Close the box</button>
+    <span class="scene-caption">Frank Ndlovu · Interactive portfolio · 2026</span>
+    </div><!-- /.scene-canvas -->
+    <!-- Portrait UI uses real, visible category buttons; desktop hotspots are hidden. -->
+    <section class="portrait-ui" aria-label="Portfolio navigation on a small screen">
+      <div class="portrait-ui__top"><strong>Frank Ndlovu</strong><span>Software · Cloud · DevOps</span></div>
+      <button type="button" class="portrait-ui__open" id="portraitOpen" aria-label="Open portfolio box">Press to open</button>
+      <div class="portrait-ui__intro"><span>Portfolio · 2026</span><h1>Built to create.<br>Engineered to ship.</h1><p>Software Developer &amp; DevOps Engineer working across backend systems, cloud, enterprise integrations and security.</p><div class="portrait-ui__chips"><i>.NET / C#</i><i>Azure</i><i>DevOps</i><i>Integrations</i></div></div>
+      <div class="portrait-shortcuts"><button type="button" data-open="selected">Selected work ↗</button><button type="button" data-open="contact">Contact</button></div>
+      <div class="portrait-ui__actions" id="portraitActions">
+        <p>Choose what to explore</p>
+        <button data-open="about" type="button">Profile &amp; Credentials</button>
+        <button data-open="apps" type="button">Live Websites</button>
+        <button data-open="projects" type="button">Apps &amp; Platforms</button>
+        <button data-open="camera" type="button">Cloud &amp; DevOps</button>
+        <button data-open="swatch" type="button">Security &amp; Integrations</button>
+        <button data-open="brand" type="button">Ideas &amp; Ventures</button>
+      </div>
+      <button type="button" class="portrait-ui__close" id="portraitClose">Close the box</button>
+    </section>
+  </main>
+  <nav class="discovery-nav" aria-label="Explore portfolio" data-dialog-background>
+    <button type="button" id="discoverToggle" aria-expanded="false" aria-controls="discoveryLinks">Explore</button><div id="discoveryLinks">
+    <button type="button" data-open="selected">Selected work</button><button type="button" data-open="lab">Engineering lab</button><button type="button" data-open="archive">Project archive</button>
+    <label>Motion <select id="motionChoice"><option value="system">System</option><option value="reduce">Reduced</option></select></label>
+  </div></nav>
+  <nav aria-label="Static project navigation" data-dialog-background><a class="static-access" href="projects/">Project index</a></nav>
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <button type="button" class="overlay__scrim" id="scrim" tabindex="-1" aria-label="Close overlay"></button>
+    <div class="modal-host" id="modalHost" role="dialog" aria-modal="true" tabindex="-1" aria-label="Portfolio details"></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><style>html,body{overflow:auto}.stage,.discovery-nav{display:none}</style><article class="static-summary"><h1>Frank Ndlovu</h1><p>Software Developer &amp; DevOps Engineer. Built to create. Engineered to ship.</p><h2>Selected work</h2><ul><li><a href="projects/sheai-global-academy/">SHE.AI Global Academy</a></li><li><a href="projects/azure-foundry-lab/">Azure Foundry Lab</a></li><li><a href="projects/light-house/">Light House</a></li><li><a href="projects/ai-cloud-automation/">AI Cloud Automation</a></li><li><a href="projects/botha-copo-attorneys/">Botha Copo Attorneys</a></li><li><a href="projects/frankacademy/">FrankAcademy</a></li><li><a href="assets/docs/Frank-Ndlovu-CV.pdf">Download approved CV</a></li></ul></article></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

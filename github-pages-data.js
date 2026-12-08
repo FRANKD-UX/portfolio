@@ -1,8 +1,37 @@
-/** Curated public-website inventory, including GitHub Pages and Vercel.
- * Sources inspected through the GitHub connector on 2026-11-23;
- * HTTP availability of owner-supplied site URLs was not independently verified.
- * Preview illustrations are NOT live website screenshots. */
+/** Curated public website observations. Availability is dated, not a service guarantee. */
 export const LIVE_PAGES = [
+  {
+    "id": "sheai-global-academy",
+    "repo": "sheai-global-academy",
+    "name": "SHE.AI Global Academy",
+    "description": "An editorial learning catalogue with guided discovery. Public frontend; current source and deployed revision are recorded separately.",
+    "url": "https://frankd-ux.github.io/sheai-global-academy/",
+    "source": "https://github.com/FRANKD-UX/sheai-global-academy",
+    "language": "React / TypeScript / Vite",
+    "platform": "GitHub Pages",
+    "caseId": "sheai-global-academy",
+    "accent": "#a65d45",
+    "preview": "assets/technical/sheai-global-academy-card.svg",
+    "verified": true,
+    "checkedAt": "2026-12-08T16:57:44.308Z",
+    "statusLabel": "Website reachable at capture time",
+    "screenshots": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/sheai-global-academy-desktop.jpg",
+        "caption": "Deployed website · 1440 × 900 · captured 2026-12-08"
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/sheai-global-academy-mobile.jpg",
+        "caption": "Deployed website · 390 × 844 · captured 2026-12-08"
+      }
+    ]
+  },
   {
     "id": "nomanova",
     "repo": "Nomanova",
@@ -12,12 +41,28 @@ export const LIVE_PAGES = [
     "source": "https://github.com/FRANKD-UX/Nomanova",
     "language": "HTML / CSS / JavaScript / Bootstrap",
     "platform": "Vercel",
-    "verified": false,
-    "checkedAt": null,
-    "statusLabel": "Vercel URL supplied by owner; live status not independently checked",
+    "verified": true,
+    "checkedAt": "2026-12-08T16:57:58.803Z",
+    "statusLabel": "Website reachable at capture time",
     "caseId": "nomanova",
     "accent": "#245ba0",
-    "preview": "assets/previews/nomanova.svg"
+    "preview": "assets/previews/nomanova.svg",
+    "screenshots": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/nomanova-desktop.jpg",
+        "caption": "Deployed website · 1440 × 900 · captured 2026-12-08"
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/nomanova-mobile.jpg",
+        "caption": "Deployed website · 390 × 844 · captured 2026-12-08"
+      }
+    ]
   },
   {
     "id": "ubuntu-quest",
@@ -27,12 +72,28 @@ export const LIVE_PAGES = [
     "url": "https://frankd-ux.github.io/Ubuntu-Quest/",
     "source": "https://github.com/FRANKD-UX/Ubuntu-Quest",
     "language": "Next.js / TypeScript",
-    "verified": false,
-    "checkedAt": null,
-    "statusLabel": "Public URL supplied by owner; runtime not independently checked",
+    "verified": true,
+    "checkedAt": "2026-12-08T16:58:08.479Z",
+    "statusLabel": "Website reachable at capture time",
     "caseId": "ubuntu-quest",
     "accent": "#e67839",
-    "preview": "assets/previews/ubuntu-quest.svg"
+    "preview": "assets/previews/ubuntu-quest.svg",
+    "screenshots": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/ubuntu-quest-desktop.jpg",
+        "caption": "Deployed website · 1440 × 900 · captured 2026-12-08"
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/ubuntu-quest-mobile.jpg",
+        "caption": "Deployed website · 390 × 844 · captured 2026-12-08"
+      }
+    ]
   },
   {
     "id": "maximo-security",
@@ -42,12 +103,28 @@ export const LIVE_PAGES = [
     "url": "https://frankd-ux.github.io/Maximo-security-website/",
     "source": "https://github.com/FRANKD-UX/Maximo-security-website",
     "language": "HTML / CSS / JavaScript",
-    "verified": false,
-    "checkedAt": null,
-    "statusLabel": "Public URL supplied by owner; runtime not independently checked",
+    "verified": true,
+    "checkedAt": "2026-12-08T16:58:22.819Z",
+    "statusLabel": "Website reachable at capture time",
     "caseId": "maximo-security",
     "accent": "#4a6656",
-    "preview": "assets/previews/maximo-security.svg"
+    "preview": "assets/previews/maximo-security.svg",
+    "screenshots": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/maximo-security-desktop.jpg",
+        "caption": "Deployed website · 1440 × 900 · captured 2026-12-08"
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/maximo-security-mobile.jpg",
+        "caption": "Deployed website · 390 × 844 · captured 2026-12-08"
+      }
+    ]
   },
   {
     "id": "fatu-ed",
@@ -57,11 +134,59 @@ export const LIVE_PAGES = [
     "url": "https://frankd-ux.github.io/fatu-ed/",
     "source": "https://github.com/FRANKD-UX/fatu-ed",
     "language": "Next.js / TypeScript / SCSS",
-    "verified": false,
-    "checkedAt": null,
-    "statusLabel": "Previously published and supplied by owner; runtime not independently checked",
+    "verified": true,
+    "checkedAt": "2026-12-08T16:58:15.499Z",
+    "statusLabel": "Website reachable at capture time",
     "caseId": "fatu",
     "accent": "#c8a578",
-    "preview": "assets/previews/fatu-ed.svg"
+    "preview": "assets/previews/fatu-ed.svg",
+    "screenshots": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/fatu-ed-desktop.jpg",
+        "caption": "Deployed website · 1440 × 900 · captured 2026-12-08"
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/fatu-ed-mobile.jpg",
+        "caption": "Deployed website · 390 × 844 · captured 2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "botha-copo-attorneys",
+    "repo": "botha-copo-attorneys",
+    "name": "Botha Copo Attorneys",
+    "description": "Legal-services frontend with practice areas, attorney profiles and static Pages delivery.",
+    "url": "https://frankd-ux.github.io/botha-copo-attorneys/",
+    "source": "https://github.com/FRANKD-UX/botha-copo-attorneys",
+    "language": "React / TypeScript / Tailwind CSS",
+    "platform": "GitHub Pages",
+    "verified": true,
+    "checkedAt": "2026-12-08T16:57:51.231Z",
+    "statusLabel": "Website reachable at capture time",
+    "caseId": "botha-copo-attorneys",
+    "accent": "#2d4a3e",
+    "preview": "assets/previews/botha-copo.svg",
+    "screenshots": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/botha-copo-attorneys-desktop.jpg",
+        "caption": "Deployed website · 1440 × 900 · captured 2026-12-08"
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/botha-copo-attorneys-mobile.jpg",
+        "caption": "Deployed website · 390 × 844 · captured 2026-12-08"
+      }
+    ]
   }
 ];

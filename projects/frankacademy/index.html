@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="../../">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Next.js and ASP.NET learning platform with PostgreSQL-backed progress, immutable course revisions, instructor rosters and layered regression gates.">
+  <meta name="theme-color" content="#131317" />
+  <title>FrankAcademy — Full-Stack Learning Management &amp; EdTech SaaS Platform — Frank Ndlovu</title>
+  <link rel="canonical" href="https://frankd-ux.github.io/portfolio/projects/frankacademy/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="FrankAcademy — Full-Stack Learning Management &amp; EdTech SaaS Platform — Frank Ndlovu" />
+  <meta property="og:description" content="Next.js and ASP.NET learning platform with PostgreSQL-backed progress, immutable course revisions, instructor rosters and layered regression gates." />
+  <meta property="og:url" content="https://frankd-ux.github.io/portfolio/projects/frankacademy/" />
+  <meta property="og:image" content="https://frankd-ux.github.io/portfolio/assets/social-preview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Frank Ndlovu","jobTitle":"Software Developer & DevOps Engineer","url":"https://frankd-ux.github.io/portfolio/","sameAs":["https://github.com/FRANKD-UX"]}</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="modulepreload" href="portfolio-data.js" />
+  <link rel="modulepreload" href="technical-case-studies.js" />
+  <link rel="modulepreload" href="evolution-data.js" />
+  <link rel="modulepreload" href="archive-data.js" />
+  <link rel="modulepreload" href="github-pages-data.js" />
+  <link rel="modulepreload" href="modules/scene.js" />
+  <link rel="modulepreload" href="modules/artwork.js" />
+  <link rel="modulepreload" href="modules/motion.js" />
+  <link rel="modulepreload" href="modules/dialog.js" />
+  <link rel="modulepreload" href="modules/menu.js" />
+  <link rel="modulepreload" href="modules/presentation.js" />
+  <link rel="modulepreload" href="modules/profile.js" />
+  <link rel="modulepreload" href="modules/project.js" />
+  <link rel="modulepreload" href="modules/gallery.js" />
+  <link rel="modulepreload" href="modules/router.js" />
+  <link rel="modulepreload" href="modules/lab.js" />
+  <link rel="modulepreload" href="modules/utils.js" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="concept.css" />
+  <link rel="stylesheet" href="transitions.css" />
+  <link rel="stylesheet" href="phase2.css" />
+  <link rel="stylesheet" href="phase3a.css" />
+  <link rel="stylesheet" href="phase3b.css" />
+  <link rel="stylesheet" href="phase3c.css" />
+  <link rel="stylesheet" href="technical-content.css" />
+  <link rel="stylesheet" href="evolution.css" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"FrankAcademy — Full-Stack Learning Management & EdTech SaaS Platform","description":"Next.js and ASP.NET learning platform with PostgreSQL-backed progress, immutable course revisions, instructor rosters and layered regression gates.","url":"https://frankd-ux.github.io/portfolio/projects/frankacademy/","creator":{"@type":"Person","name":"Frank Ndlovu"},"creativeWorkStatus":"In development"}</script><noscript><style>.project-entry .stage,.project-entry .discovery-nav{display:none}.project-entry{overflow:auto;height:auto}.static-summary{position:relative;z-index:2}</style></noscript></head>
+<body class="artwork-pending scene-pending project-entry"><article role="main" id="staticSummary" class="static-summary"><a href="./">Frank Ndlovu — portfolio</a><h1>FrankAcademy — Full-Stack Learning Management &amp; EdTech SaaS Platform</h1><p>In development</p><p>Next.js and ASP.NET learning platform with PostgreSQL-backed progress, immutable course revisions, instructor rosters and layered regression gates.</p><h2>Problem</h2><p>Learning platforms need more than course pages. They need dependable progress records, assessment integrity, revision history and instructor visibility.</p><h2>My contribution</h2><p>My full-stack product work spans learning delivery, persistent enrolment/progress/resume, server-side assessments, instructor authoring and revision-aware rosters. It also includes API contracts, database migrations, access rules and Azure DevOps validation. This independent product is separate from the employer-held enterprise platforms.</p><h2>Result and limitations</h2><p>Private, actively developed LMS. There is no public demo or source link yet. A live URL will be added after a production release.</p><h2>Evidence</h2><p>Local source and documentation inspected in FrankAcademy and the newer FrankAcademy-local checkout. Recorded history at 836ed24 includes merges for course revisions, revision-aware rosters, instructor administration, .NET 10 migration and readiness work. Historical test records were inspected, not rerun during this portfolio change.</p><h2>Technology</h2><p>Next.js · ASP.NET Core 8 → .NET 10 · PostgreSQL · EF Core · Identity / JWT · OpenAPI · Azure DevOps · Playwright</p><img src="assets/technical/frankacademy.svg" alt="Next.js talks to the API through typed HTTP; ASP.NET/EF Core is the authoritative business persistence boundary. Original .NET 8 implementation later migrated to .NET 10." width="1000" height="600"><section><h2>Business problem and system context</h2><p>A learner journey must survive content changes and process restarts. Replacing a lesson or changing a quiz threshold in place can reinterpret historical completion and assessment results. The platform needs a stable meaning for the curriculum a learner actually enrolled in.</p><p>Next.js Server Components and Server Actions use typed HTTP to call ASP.NET controllers and application handlers. EF Core owns PostgreSQL persistence and migrations. Next.js does not directly query the database or calculate authoritative completion.</p></section><section><h2>My engineering contribution</h2><p>My full-stack product work spans learning delivery, persistent enrolment/progress/resume, server-side assessments, instructor authoring and revision-aware rosters. It also includes API contracts, database migrations, access rules and Azure DevOps validation. This independent product is separate from the employer-held enterprise platforms.</p></section><section><h2>Core implementation: revisioning without rewriting history</h2><p>Course remains the revision-specific aggregate. LogicalCourseId groups revisions under the original course; RevisionNumber and SourceRevisionId preserve version and clone lineage. A canonical public slug resolves the current publication, while an enrolled learner resolves their retained revision.</p><p>Creating a revision clones the content graph with independent module, lesson, quiz, question and option identifiers. It does not clone or move learner evidence. Published content freezes; editing happens in a working draft. Repeated clone requests return the existing family draft, with PostgreSQL indexes backing the single-draft/current-publication rules.</p><p>New enrolments select the current publication. Existing non-dropped enrolments remain attached to their historical course revision, preserving progress and attempts when a newer version changes questions, pass thresholds or required lessons. Supersession retains learning access; explicit withdrawal preserves stored history but suspends access. No automatic learner-upgrade policy is claimed.</p></section><section><h2>Data model and persistence</h2><p>Course → Module → Lesson → Quiz → Question → Option defines the content graph. Enrollment links a student to a revision; LessonProgress links an enrolment and lesson; QuizAttempt and QuizAnswer retain assessment evidence. The additive course-revision migration preserves existing identifiers and historical joins.</p><p>Publication and authoring use transactions and a PostgreSQL advisory lock, with optimistic authoring hashes checked inside that boundary. This conservative lock favours consistency at the current scale and constrains authoring/enrolment throughput; it is not presented as a high-scale distributed locking framework.</p><p>Revision-aware instructor rosters scope queries to a selected course revision, enforce ownership/Admin access and paginate enrolments and attempt history. A learner’s same-revision attempts can predate re-enrolment; the projection preserves that distinction rather than inventing an enrolment-level attempt association.</p></section><section><h2>Security, identity and integration contracts</h2><p>ASP.NET Identity and JWT establish the account/API boundary. Next.js keeps access and refresh credentials in an authenticated encrypted HttpOnly session cookie and sends access tokens server-to-server. Public registration assigns Student; staff content operations enforce Instructor ownership or Admin authorization.</p><p>Refresh credentials are hashed, rotated and revoked. Generated OpenAPI and TypeScript contracts align frontend calls with the backend surface. Guided-practice runners remain educational participation; deterministic language simulations are not arbitrary remote code execution or accredited assessment.</p></section><section><h2>Failure modes and engineering trade-offs</h2><p>In-place content editing can corrupt historical meaning. Immutable revisions avoid that at the cost of extra content rows and explicit publication rules. Current public previews and historical enrolled access use different resolution paths; cross-version lesson or quiz IDs must not bypass enrolment checks.</p><p>Development reseeding is another writer: it must not reopen retired content or reset a learner’s history. The versioning work added history-aware seeding protection and PostgreSQL-backed HTTP regression. Schema downgrade is guarded once cloned revisions exist; coordinated application/schema changes and restore/roll-forward decisions remain necessary.</p></section><section><h2>DevOps, testing and validation</h2><p>Azure DevOps YAML runs frontend lint/type/test/build, backend builds/tests, real PostgreSQL suites, EF model/SQL checks, generated-contract drift checks and Chromium end-to-end journeys. Result verification distinguishes opt-in relational cases from default tests, avoiding a false green when PostgreSQL coverage is skipped.</p><p>Repository records include course-versioning migration/concurrency/rollback checks, PostgreSQL-backed HTTP preservation across reseeding, revision-aware roster access checks and browser resume/restart journeys. These are historical records for identified source revisions, not tests executed during this portfolio update. No overlapping suite totals are added into a synthetic unique-test count.</p><p>Local recorded merge history includes course versioning (#40), revision-aware roster (#41), instructor administration (#42), .NET 10 migration (#44) and readiness work (#46). Source presence and merge history support implementation claims; they do not establish a live deployment or enforced branch governance.</p></section><section><h2>Outcomes, evidence and implementation status</h2><p>The implementation preserves historical learner state as course definitions evolve and supplies instructor visibility into revision-specific enrolments and attempts. This is a concrete data-integrity outcome, not a claim of accredited assessment or commercial usage.</p><p>The newer release-readiness report still says NO-GO for public launch. Approved hosting, real email delivery, production curriculum, privacy/operations decisions and final release authorization remain open. Production configuration guards and disposable recovery rehearsals do not establish production operation. No QCTO accreditation or compliance certification is claimed.</p></section><nav><a href="?view=selected">Selected work</a> · <a href="?view=projects">Category</a></nav></article>
+  <p id="artworkNotice" role="status" hidden data-dialog-background></p>
+  <main class="stage concept-stage" id="stage" aria-label="Frank Ndlovu’s interactive portfolio box">
+    <!-- The approved open desk persists in every state. Only a crop of the
+         original closed lid moves; all desk props remain in artwork coordinates. -->
+    <div class="scene-canvas" id="sceneCanvas">
+    <div class="concept-art concept-art--open" aria-hidden="true">
+      <img src="assets/scenes/delivery/open-labels-clean.webp" width="1672" height="941" alt="" draggable="false">
+      <img class="object-bed" src="assets/scenes/delivery/object-bed.webp" width="1672" height="941" alt="" draggable="false">
+      <div class="concept-portrait concept-portrait--open"><img src="assets/profile/frank-portrait.jpg" alt=""></div>
+    </div>
+
+    <nav class="nav concept-nav" aria-label="Main navigation">
+      <button class="nav__brand" id="homeBtn" type="button" aria-label="Frank Ndlovu — return to closed box"><span class="nav__dot"></span>Frank Ndlovu</button>
+      <div class="nav__right">
+        <button class="nav__link" type="button" data-open="about" aria-label="Open profile">Profile</button>
+        <div class="nav__projects">
+          <button class="nav__link" id="projectsToggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Open projects menu">Projects</button>
+          <div class="dropdown" id="navDropdown" role="menu">
+            <button type="button" role="menuitem" data-open="apps">Live Websites</button>
+            <button type="button" role="menuitem" data-open="projects">Apps &amp; Platforms</button>
+            <button type="button" role="menuitem" data-open="camera">Cloud &amp; DevOps</button>
+            <button type="button" role="menuitem" data-open="swatch">Security &amp; Integrations</button>
+            <button type="button" role="menuitem" data-open="brand">Ideas &amp; Ventures</button>
+          </div>
+        </div>
+        <button class="nav__link" type="button" data-open="contact" aria-label="Open contact information">Contact</button>
+      </div>
+    </nav>
+
+    <section class="scene-intro" aria-label="Professional introduction">
+      <div><h1>Frank Ndlovu <span>· Software Developer &amp; DevOps Engineer</span></h1><p>Built to create. Engineered to ship.</p></div>
+      <button type="button" data-open="selected">Selected work ↗</button>
+    </section>
+    <section class="box" id="box" aria-label="The interactive portfolio box">
+      <!-- Crop only the lid; its portrait shares the exact lid transform. -->
+      <div class="lid-motion" aria-hidden="true">
+      <div class="concept-lid-skin">
+        <div class="concept-portrait concept-portrait--closed"><img src="assets/profile/frank-portrait.jpg" alt=""></div>
+      </div>
+      </div>
+      <div class="objects" id="objects" inert>
+        <button class="object object--camera" type="button" data-open="apps" aria-label="View live websites"><span class="object__hint">Live Websites</span></button>
+        <button class="object object--phone" type="button" data-open="projects" aria-label="Explore apps and platforms"><span class="object__hint">Apps &amp; Platforms</span></button>
+        <button class="object object--id" type="button" data-open="about" aria-label="About Me — profile and credentials"><span class="object__hint">About Me</span></button>
+        <button class="object object--folder" type="button" data-open="camera" aria-label="Explore cloud and DevOps"><span class="object__hint">Cloud &amp; DevOps</span></button>
+        <button class="object object--swatch" type="button" data-open="swatch" aria-label="Explore security and integrations"><span class="object__hint">Security &amp; Integrations</span></button>
+        <button class="object object--idea" type="button" data-open="brand" aria-label="Explore ideas and ventures"><span class="object__hint">Ideas &amp; Ventures</span></button>
+      </div>
+      <button class="lid" id="lid" type="button" aria-label="Press to open Frank's portfolio box"><span class="sr-only">Press to open</span></button>
+    </section>
+
+    <button class="rebox" id="rebox" type="button">Close the box</button>
+    <span class="scene-caption">Frank Ndlovu · Interactive portfolio · 2026</span>
+    </div><!-- /.scene-canvas -->
+    <!-- Portrait UI uses real, visible category buttons; desktop hotspots are hidden. -->
+    <section class="portrait-ui" aria-label="Portfolio navigation on a small screen">
+      <div class="portrait-ui__top"><strong>Frank Ndlovu</strong><span>Software · Cloud · DevOps</span></div>
+      <button type="button" class="portrait-ui__open" id="portraitOpen" aria-label="Open portfolio box">Press to open</button>
+      <div class="portrait-ui__intro"><span>Portfolio · 2026</span><h1>Built to create.<br>Engineered to ship.</h1><p>Software Developer &amp; DevOps Engineer working across backend systems, cloud, enterprise integrations and security.</p><div class="portrait-ui__chips"><i>.NET / C#</i><i>Azure</i><i>DevOps</i><i>Integrations</i></div></div>
+      <div class="portrait-shortcuts"><button type="button" data-open="selected">Selected work ↗</button><button type="button" data-open="contact">Contact</button></div>
+      <div class="portrait-ui__actions" id="portraitActions">
+        <p>Choose what to explore</p>
+        <button data-open="about" type="button">Profile &amp; Credentials</button>
+        <button data-open="apps" type="button">Live Websites</button>
+        <button data-open="projects" type="button">Apps &amp; Platforms</button>
+        <button data-open="camera" type="button">Cloud &amp; DevOps</button>
+        <button data-open="swatch" type="button">Security &amp; Integrations</button>
+        <button data-open="brand" type="button">Ideas &amp; Ventures</button>
+      </div>
+      <button type="button" class="portrait-ui__close" id="portraitClose">Close the box</button>
+    </section>
+  </main>
+  <nav class="discovery-nav" aria-label="Explore portfolio" data-dialog-background>
+    <button type="button" id="discoverToggle" aria-expanded="false" aria-controls="discoveryLinks">Explore</button><div id="discoveryLinks">
+    <button type="button" data-open="selected">Selected work</button><button type="button" data-open="lab">Engineering lab</button><button type="button" data-open="archive">Project archive</button>
+    <label>Motion <select id="motionChoice"><option value="system">System</option><option value="reduce">Reduced</option></select></label>
+  </div></nav>
+  <nav aria-label="Static project navigation" data-dialog-background><a class="static-access" href="projects/">Project index</a></nav>
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <button type="button" class="overlay__scrim" id="scrim" tabindex="-1" aria-label="Close overlay"></button>
+    <div class="modal-host" id="modalHost" role="dialog" aria-modal="true" tabindex="-1" aria-label="Portfolio details"></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><style>html,body{overflow:auto}.stage,.discovery-nav{display:none}</style><article class="static-summary"><h1>Frank Ndlovu</h1><p>Software Developer &amp; DevOps Engineer. Built to create. Engineered to ship.</p><h2>Selected work</h2><ul><li><a href="projects/sheai-global-academy/">SHE.AI Global Academy</a></li><li><a href="projects/azure-foundry-lab/">Azure Foundry Lab</a></li><li><a href="projects/light-house/">Light House</a></li><li><a href="projects/ai-cloud-automation/">AI Cloud Automation</a></li><li><a href="projects/botha-copo-attorneys/">Botha Copo Attorneys</a></li><li><a href="projects/frankacademy/">FrankAcademy</a></li><li><a href="assets/docs/Frank-Ndlovu-CV.pdf">Download approved CV</a></li></ul></article></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

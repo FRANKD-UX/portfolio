@@ -1,0 +1,148 @@
+[
+  {
+    "repo": "ai-cloud-infrastructure-automation",
+    "id": "ai-cloud-automation",
+    "category": "Cloud infrastructure and DevOps"
+  },
+  {
+    "repo": "AirBnB_clone",
+    "id": "airbnb_clone",
+    "category": "Computer science foundations and coursework"
+  },
+  {
+    "repo": "alx-airbnb-database",
+    "id": "alx-airbnb-database",
+    "category": "Computer science foundations and coursework"
+  },
+  {
+    "repo": "alx-backend-javascript",
+    "id": "alx-backend-javascript",
+    "category": "Computer science foundations and coursework"
+  },
+  {
+    "repo": "alx-backend-python",
+    "id": "alx-backend-python",
+    "category": "Computer science foundations and coursework"
+  },
+  {
+    "repo": "alx-files_manager",
+    "id": "alx-files_manager",
+    "category": "Computer science foundations and coursework"
+  },
+  {
+    "repo": "alx-system_engineering-devops",
+    "id": "alx-system_engineering-devops",
+    "category": "Computer science foundations and coursework"
+  },
+  {
+    "repo": "Async-Weather-News-Dashboard",
+    "id": "async-weather-news-dashboard",
+    "category": "Backend engineering and APIs"
+  },
+  {
+    "repo": "Azure-Foundry-Agentic-Engineering-Lab",
+    "id": "azure-foundry-lab",
+    "category": "AI and agentic engineering"
+  },
+  {
+    "repo": "botha-copo-attorneys",
+    "id": "botha-copo-attorneys",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/botha-copo-attorneys/"
+  },
+  {
+    "repo": "bowhle-project",
+    "id": "bowhle-project",
+    "category": "Backend engineering and APIs"
+  },
+  {
+    "repo": "Chatbot",
+    "id": "chatbot",
+    "category": "Independent products"
+  },
+  {
+    "repo": "fatu-ed",
+    "id": "fatu",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/fatu-ed/"
+  },
+  {
+    "repo": "FNB-appoftheyear-yearbook",
+    "id": "fnb-appoftheyear-yearbook",
+    "category": "Experimental projects"
+  },
+  {
+    "repo": "library-api",
+    "id": "library-api",
+    "category": "Backend engineering and APIs"
+  },
+  {
+    "repo": "light-house",
+    "id": "light-house",
+    "category": "Independent products"
+  },
+  {
+    "repo": "Maximo-security-website",
+    "id": "maximo-security",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/Maximo-security-website/"
+  },
+  {
+    "repo": "mentorship-app",
+    "id": "mentorship-app",
+    "category": "Experimental projects"
+  },
+  {
+    "repo": "monty",
+    "id": "monty",
+    "category": "Computer science foundations and coursework"
+  },
+  {
+    "repo": "NGO-site-",
+    "id": "ngo-site-",
+    "category": "Experimental projects"
+  },
+  {
+    "repo": "Nomanova",
+    "id": "nomanova",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://nomanova.vercel.app/"
+  },
+  {
+    "repo": "printf",
+    "id": "printf",
+    "category": "Computer science foundations and coursework"
+  },
+  {
+    "repo": "RegiPoint",
+    "id": "regipoint",
+    "category": "Independent products"
+  },
+  {
+    "repo": "RSA-Factoring-Challenge",
+    "id": "rsa-factoring-challenge",
+    "category": "Computer science foundations and coursework"
+  },
+  {
+    "repo": "sheai-global-academy",
+    "id": "sheai-global-academy",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/sheai-global-academy/"
+  },
+  {
+    "repo": "simple_shell",
+    "id": "simple_shell",
+    "category": "Computer science foundations and coursework"
+  },
+  {
+    "repo": "sorting_algorithms",
+    "id": "sorting_algorithms",
+    "category": "Computer science foundations and coursework"
+  },
+  {
+    "repo": "Ubuntu-Quest",
+    "id": "ubuntu-quest",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/Ubuntu-Quest/"
+  }
+]

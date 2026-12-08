@@ -1,0 +1,296 @@
+[
+  {
+    "repo": "ai-cloud-infrastructure-automation",
+    "id": "ai-cloud-automation",
+    "category": "Cloud infrastructure and DevOps",
+    "source": "https://github.com/FRANKD-UX/ai-cloud-infrastructure-automation",
+    "revision": "ad26f35f22fdd6033240a92f32b565b13572d55f",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "AirBnB_clone",
+    "id": "airbnb_clone",
+    "category": "Computer science foundations and coursework",
+    "source": "https://github.com/FRANKD-UX/AirBnB_clone",
+    "revision": "862f95a70ea4820441b7213b2fa0b20f1404e5e0",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "alx-airbnb-database",
+    "id": "alx-airbnb-database",
+    "category": "Computer science foundations and coursework",
+    "source": "https://github.com/FRANKD-UX/alx-airbnb-database",
+    "revision": "5b09591e1bb7cf0ebb39030e0849691ff00fe386",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "alx-backend-javascript",
+    "id": "alx-backend-javascript",
+    "category": "Computer science foundations and coursework",
+    "source": "https://github.com/FRANKD-UX/alx-backend-javascript",
+    "revision": "0db5d4cfe63e04f6ab5cee69da3005d25049e5d5",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "alx-backend-python",
+    "id": "alx-backend-python",
+    "category": "Computer science foundations and coursework",
+    "source": "https://github.com/FRANKD-UX/alx-backend-python",
+    "revision": "3b23506a4df300afec36ada8f89119446e5e0371",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "alx-files_manager",
+    "id": "alx-files_manager",
+    "category": "Computer science foundations and coursework",
+    "source": "https://github.com/FRANKD-UX/alx-files_manager",
+    "revision": "3ca6ec4f1690db0db8c259b4c1e63e430b12ea37",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "alx-system_engineering-devops",
+    "id": "alx-system_engineering-devops",
+    "category": "Computer science foundations and coursework",
+    "source": "https://github.com/FRANKD-UX/alx-system_engineering-devops",
+    "revision": "043ccd013d9959577d64959e2f1c25806c24b2be",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "Async-Weather-News-Dashboard",
+    "id": "async-weather-news-dashboard",
+    "category": "Backend engineering and APIs",
+    "source": "https://github.com/FRANKD-UX/Async-Weather-News-Dashboard",
+    "revision": "2277c5b502ff505a7a72cb0f43f314f505b2a95b",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "Azure-Foundry-Agentic-Engineering-Lab",
+    "id": "azure-foundry-lab",
+    "category": "AI and agentic engineering",
+    "source": "https://github.com/FRANKD-UX/Azure-Foundry-Agentic-Engineering-Lab",
+    "revision": "b2f2857e58c9b9a965faa484dcb4a8fbaaf7db59",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "botha-copo-attorneys",
+    "id": "botha-copo-attorneys",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/botha-copo-attorneys/",
+    "source": "https://github.com/FRANKD-UX/botha-copo-attorneys",
+    "revision": "dd5781dd04b397abda766e3bd205fbc6861765e0",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public",
+    "deployment": {
+      "url": "https://frankd-ux.github.io/botha-copo-attorneys/",
+      "checkedAt": "2026-12-08T17:45:06.864Z",
+      "reachable": true,
+      "lastSuccessfulAt": "2026-12-08T17:45:06.864Z"
+    }
+  },
+  {
+    "repo": "bowhle-project",
+    "id": "bowhle-project",
+    "category": "Backend engineering and APIs",
+    "source": "https://github.com/FRANKD-UX/bowhle-project",
+    "revision": "13ee1f525a46747914a90be163af70dc6c9b3d2b",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "Chatbot",
+    "id": "chatbot",
+    "category": "Independent products",
+    "source": "https://github.com/FRANKD-UX/Chatbot",
+    "revision": "e6262fa25132046c43ff7cde5320b3b6a044791f",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "fatu-ed",
+    "id": "fatu",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/fatu-ed/",
+    "source": "https://github.com/FRANKD-UX/fatu-ed",
+    "revision": "7fed7c0ef006b08206f1d71991792d06e63eb6a8",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public",
+    "deployment": {
+      "url": "https://frankd-ux.github.io/fatu-ed/",
+      "checkedAt": "2026-12-08T17:45:06.864Z",
+      "reachable": true,
+      "lastSuccessfulAt": "2026-12-08T17:45:06.864Z"
+    }
+  },
+  {
+    "repo": "FNB-appoftheyear-yearbook",
+    "id": "fnb-appoftheyear-yearbook",
+    "category": "Experimental projects",
+    "source": "https://github.com/FRANKD-UX/FNB-appoftheyear-yearbook",
+    "revision": "a1e97cfb504482aea16ec5c353dea9c79fb9eedc",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "library-api",
+    "id": "library-api",
+    "category": "Backend engineering and APIs",
+    "source": "https://github.com/FRANKD-UX/library-api",
+    "revision": "876c486939a723f24d8a06572b0115fe71a299a7",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "light-house",
+    "id": "light-house",
+    "category": "Independent products",
+    "source": "https://github.com/FRANKD-UX/light-house",
+    "revision": "cc82f5044288f9a35894b06c9d8b08efa228b13f",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "Maximo-security-website",
+    "id": "maximo-security",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/Maximo-security-website/",
+    "source": "https://github.com/FRANKD-UX/Maximo-security-website",
+    "revision": "37259e7f801e6c8487982fb206605d68e6fbbe15",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public",
+    "deployment": {
+      "url": "https://frankd-ux.github.io/Maximo-security-website/",
+      "checkedAt": "2026-12-08T17:45:06.864Z",
+      "reachable": true,
+      "lastSuccessfulAt": "2026-12-08T17:45:06.864Z"
+    }
+  },
+  {
+    "repo": "mentorship-app",
+    "id": "mentorship-app",
+    "category": "Experimental projects",
+    "source": "https://github.com/FRANKD-UX/mentorship-app",
+    "revision": "22208e38e67b8c52dfddc6df5417f675d79b8bb2",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "monty",
+    "id": "monty",
+    "category": "Computer science foundations and coursework",
+    "source": "https://github.com/FRANKD-UX/monty",
+    "revision": "ea7fcbfd45f2790c6af1561b6c6cf421bc20a480",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "NGO-site-",
+    "id": "ngo-site-",
+    "category": "Experimental projects",
+    "source": "https://github.com/FRANKD-UX/NGO-site-",
+    "revision": "a1550534f791a970b62791722f4935edd9ad592e",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "Nomanova",
+    "id": "nomanova",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://nomanova.vercel.app/",
+    "source": "https://github.com/FRANKD-UX/Nomanova",
+    "revision": "711fd0cba08dc1d9e080c466c35d31c011cc12af",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public",
+    "deployment": {
+      "url": "https://nomanova.vercel.app/",
+      "checkedAt": "2026-12-08T17:45:06.864Z",
+      "reachable": true,
+      "lastSuccessfulAt": "2026-12-08T17:45:06.864Z"
+    }
+  },
+  {
+    "repo": "printf",
+    "id": "printf",
+    "category": "Computer science foundations and coursework",
+    "source": "https://github.com/FRANKD-UX/printf",
+    "revision": "8ffcb11aa9b90a828a8fe552ac8e1e7dd743d117",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "RegiPoint",
+    "id": "regipoint",
+    "category": "Independent products",
+    "source": "https://github.com/FRANKD-UX/RegiPoint",
+    "revision": "58aaa89e0ff54a1b635756e48e2ebb8d1e9e544e",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "RSA-Factoring-Challenge",
+    "id": "rsa-factoring-challenge",
+    "category": "Computer science foundations and coursework",
+    "source": "https://github.com/FRANKD-UX/RSA-Factoring-Challenge",
+    "revision": "db499ad8237e649a9a4031dae7d855f445e86397",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "sheai-global-academy",
+    "id": "sheai-global-academy",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/sheai-global-academy/",
+    "source": "https://github.com/FRANKD-UX/sheai-global-academy",
+    "revision": "871d3a45f43a08c7f34f268d5e7ec205d49aa495",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public",
+    "deployment": {
+      "url": "https://frankd-ux.github.io/sheai-global-academy/",
+      "checkedAt": "2026-12-08T17:45:06.864Z",
+      "reachable": true,
+      "lastSuccessfulAt": "2026-12-08T17:45:06.864Z"
+    }
+  },
+  {
+    "repo": "simple_shell",
+    "id": "simple_shell",
+    "category": "Computer science foundations and coursework",
+    "source": "https://github.com/FRANKD-UX/simple_shell",
+    "revision": "704f10d04e53520457e91d9977c15f4c343f70b8",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "sorting_algorithms",
+    "id": "sorting_algorithms",
+    "category": "Computer science foundations and coursework",
+    "source": "https://github.com/FRANKD-UX/sorting_algorithms",
+    "revision": "a896375164dc67084d791c855aa1a841363f4e63",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public"
+  },
+  {
+    "repo": "Ubuntu-Quest",
+    "id": "ubuntu-quest",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/Ubuntu-Quest/",
+    "source": "https://github.com/FRANKD-UX/Ubuntu-Quest",
+    "revision": "052b92da4cb9110704b6574ae4352638488d01ee",
+    "checkedAt": "2026-12-08T17:45:06.864Z",
+    "visibility": "public",
+    "deployment": {
+      "url": "https://frankd-ux.github.io/Ubuntu-Quest/",
+      "checkedAt": "2026-12-08T17:45:06.864Z",
+      "reachable": true,
+      "lastSuccessfulAt": "2026-12-08T17:45:06.864Z"
+    }
+  }
+]
