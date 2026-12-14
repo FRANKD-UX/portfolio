@@ -81,6 +81,12 @@ test("gallery includes desktop and mobile previews for each website", async ({
   for (const id of siteIds) {
     await page.locator(`[data-live="${id}"]`).click();
     await expect(page.locator(".website-screenshots img")).toHaveCount(2);
+    await expect(
+      page.locator(".website-screenshots__phone img"),
+    ).toHaveAttribute("alt", /deployed mobile homepage$/);
+    await expect(
+      page.locator(".website-screenshots figure > img"),
+    ).toHaveAttribute("alt", /deployed desktop homepage$/);
     await page
       .locator(".website-screenshots img")
       .evaluateAll((imgs) => Promise.all(imgs.map((i) => i.decode())));

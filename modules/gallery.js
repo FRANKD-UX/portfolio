@@ -52,7 +52,20 @@ export function renderLivePage(page) {
  <div class="modal__body"><div class="eyebrow">${safe(page.platform || "GitHub Pages")} / ${safe(page.repo)}</div><h2 class="hand-head">${safe(page.name)}.</h2>
  <p class="lead">${safe(page.description || "A website published from one of my public GitHub repositories.")}</p>
  <div class="live-meta"><span class="live-status ${page.verified ? "live-status--verified" : ""}">${safe(checked)}</span>${page.language ? `<span>${safe(page.language)}</span>` : ""}</div>
- ${page.screenshots?.length ? `<div class="website-screenshots">${page.screenshots.map((shot) => `<figure><img src="${safe(shot.path)}" alt="${safe(page.name)} deployed ${safe(shot.device)} homepage" width="${shot.width}" height="${shot.height}" loading="lazy"><figcaption>${safe(shot.caption)}</figcaption></figure>`).join("")}</div>` : `<figure class="live-detail__preview"><img src="${safe(detail?.diagram || page.preview)}" alt="Architecture illustration for ${safe(page.name)}" loading="lazy"><figcaption>Illustration · Deployed screenshot unavailable</figcaption></figure>`}
+ ${
+   page.screenshots?.length
+     ? `<div class="website-screenshots">${page.screenshots
+         .map((shot) => {
+           const image = `<img src="${safe(shot.path)}" alt="${safe(page.name)} deployed ${safe(shot.device)} homepage" width="${shot.width}" height="${shot.height}" loading="lazy">`;
+           const preview =
+             shot.device === "mobile"
+               ? `<div class="website-screenshots__phone">${image}</div>`
+               : image;
+           return `<figure>${preview}<figcaption>${safe(shot.caption)}</figcaption></figure>`;
+         })
+         .join("")}</div>`
+     : `<figure class="live-detail__preview"><img src="${safe(detail?.diagram || page.preview)}" alt="Architecture illustration for ${safe(page.name)}" loading="lazy"><figcaption>Illustration · Deployed screenshot unavailable</figcaption></figure>`
+ }
  <div class="live-links"><a href="${safe(page.url)}" target="_blank" rel="noopener noreferrer" class="ink-btn">View website</a><a href="${safe(page.source)}" target="_blank" rel="noopener noreferrer" class="ink-btn ink-btn--light">View source repository</a>${detail ? `<button type="button" class="ink-btn ink-btn--light" data-view="case:${safe(detail.id)}">Read case study</button>` : ""}</div>
  <p class="catalog-note">Availability records show an HTTP observation at capture time. Screenshots show the deployed frontend; current source and complete functional acceptance are separate evidence.</p>
  </div></section>`;
