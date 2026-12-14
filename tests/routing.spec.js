@@ -95,6 +95,38 @@ test("gallery includes desktop and mobile previews for each website", async ({
     await expect(page.locator(".device-row")).toHaveCount(siteIds.length);
   }
 });
+for (const { width, height, view, shortcut } of [
+  { width: 1440, height: 900, view: "apps", shortcut: "#objects" },
+  {
+    width: 390,
+    height: 844,
+    view: "live:skycakes",
+    shortcut: "#portraitActions",
+  },
+]) {
+  test(`closing a direct ${view} link reveals the open suitcase`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height });
+    await page.goto(`/portfolio/?view=${view}`);
+    await page
+      .getByRole("button", { name: /^(Close camera viewer|Close)$/ })
+      .click();
+    await expect(page.getByRole("dialog")).not.toBeVisible();
+    await expect(page.locator("#box")).toHaveAttribute(
+      "data-lid-state",
+      "open",
+    );
+    const galleryShortcut = page.locator(`${shortcut} [data-open="apps"]`);
+    await expect(galleryShortcut).toBeFocused();
+    await page.keyboard.press("Enter");
+    await expect(page.getByRole("dialog")).toHaveAccessibleName(
+      "Public websites viewer",
+    );
+    await page.keyboard.press("Escape");
+    await expect(galleryShortcut).toBeFocused();
+  });
+}
 test("archive searches include coursework and retain investigations", async ({
   page,
 }) => {

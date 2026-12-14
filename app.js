@@ -144,10 +144,18 @@ function showModal(key) {
       );
   }
   currentView = key;
+  const isWebsiteView = key === "apps" || key.startsWith("live:");
+  if (isWebsiteView) scene.openBox({ immediate: true });
   router.push(key);
   host.classList.toggle("modal-host--case", key.startsWith("case:"));
   host.innerHTML = render(key);
-  dialog.open(viewFocus.get(key));
+  const websiteShortcut = isWebsiteView
+    ? $(
+        '[data-open="apps"]',
+        stage.classList.contains("is-portrait") ? portraitActions : objects,
+      )
+    : undefined;
+  dialog.open(viewFocus.get(key), websiteShortcut);
   const scroll = $("#caseScroll");
   if (scroll) scroll.scrollTop = 0;
 }

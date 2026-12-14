@@ -198,7 +198,7 @@ export function initScene({ hideModal, isModalOpen }) {
       );
     });
   }
-  async function runLid(opening) {
+  async function runLid(opening, immediate = false) {
     const run = ++lidRun;
     const focused = document.activeElement;
     const moveFocus =
@@ -217,7 +217,7 @@ export function initScene({ hideModal, isModalOpen }) {
     // animate() installs the first closing keyframe in this same rendering task.
     lidMotion.hidden = false;
     try {
-      await moveLid(opening);
+      if (!immediate) await moveLid(opening);
     } finally {
       if (run === lidRun) {
         lidMotion.hidden = opening;
@@ -237,9 +237,10 @@ export function initScene({ hideModal, isModalOpen }) {
       }
     }
   }
-  async function openBox() {
-    if (!artworkReady || opened || animating) return;
-    await runLid(true);
+  async function openBox({ immediate = false } = {}) {
+    if (!artworkReady || box.classList.contains("is-open")) return;
+    if (animating && !immediate) return;
+    await runLid(true, immediate);
   }
   async function closeBox() {
     if (!opened || animating) return;

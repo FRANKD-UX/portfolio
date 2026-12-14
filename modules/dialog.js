@@ -55,11 +55,15 @@ export function createDialog(host, overlay, background) {
       host.focus({ preventScroll: true });
   });
   return {
-    open(selector) {
-      if (!overlay.classList.contains("is-visible"))
-        origin = document.activeElement?.closest("#navDropdown")
+    open(selector, fallbackOrigin) {
+      if (!overlay.classList.contains("is-visible")) {
+        const active = document.activeElement;
+        origin = active?.closest("#navDropdown")
           ? document.querySelector("#projectsToggle")
-          : document.activeElement;
+          : active;
+        if ((!active || active === document.body) && fallbackOrigin)
+          origin = fallbackOrigin;
+      }
       for (const el of background) el.inert = true;
       overlay.classList.add("is-visible");
       overlay.setAttribute("aria-hidden", "false");
