@@ -1,6 +1,38 @@
 /** Owner-reviewed website capture observations; HTTP availability is not functional acceptance. */
 export const LIVE_PAGES = [
   {
+    "id": "skycakes",
+    "repo": "skycakes",
+    "name": "Skycakes",
+    "description": "A bakery website for custom cakes in Cosmo City, Johannesburg, with a photo gallery and a WhatsApp enquiry form.",
+    "url": "https://frankd-ux.github.io/skycakes/",
+    "source": "https://github.com/FRANKD-UX/skycakes",
+    "language": "React / TypeScript / Vite",
+    "platform": "GitHub Pages",
+    "caseId": "skycakes",
+    "accent": "#a65d45",
+    "preview": "assets/technical/skycakes-card.svg",
+    "verified": true,
+    "checkedAt": "2026-12-14T17:13:26.066Z",
+    "statusLabel": "Website reachable at capture time",
+    "screenshots": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/skycakes-desktop.jpg",
+        "caption": "Deployed website · 1440 × 900 · captured 2026-12-14"
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/skycakes-mobile.jpg",
+        "caption": "Deployed website · 390 × 844 · captured 2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "sheai-global-academy",
     "repo": "sheai-global-academy",
     "name": "SHE.AI Global Academy",

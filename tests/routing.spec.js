@@ -69,6 +69,7 @@ test("gallery includes desktop and mobile previews for each website", async ({
 }) => {
   await page.goto("/?view=apps");
   const siteIds = [
+    "skycakes",
     "sheai-global-academy",
     "botha-copo-attorneys",
     "nomanova",

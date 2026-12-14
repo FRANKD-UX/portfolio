@@ -269,6 +269,22 @@
     "visibility": "public"
   },
   {
+    "repo": "skycakes",
+    "id": "skycakes",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/skycakes/",
+    "source": "https://github.com/FRANKD-UX/skycakes",
+    "revision": "877d4b54bee9066e3697fffd233f23d7500f4b83",
+    "checkedAt": "2026-12-14T17:15:50.000Z",
+    "visibility": "public",
+    "deployment": {
+      "url": "https://frankd-ux.github.io/skycakes/",
+      "checkedAt": "2026-12-14T17:13:26.066Z",
+      "reachable": true,
+      "lastSuccessfulAt": "2026-12-14T17:13:26.066Z"
+    }
+  },
+  {
     "repo": "sorting_algorithms",
     "id": "sorting_algorithms",
     "category": "Computer science foundations and coursework",

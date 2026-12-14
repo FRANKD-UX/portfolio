@@ -228,6 +228,47 @@ export const EVOLUTION_PROJECTS = [
       ),
     ],
   ),
+  {
+    ...study(
+      "skycakes",
+      "Skycakes",
+      "apps",
+      "Live website",
+      "A responsive bakery website for Skycakes in Cosmo City, Johannesburg, with a cake gallery and a WhatsApp enquiry flow.",
+      [
+        "React",
+        "TypeScript",
+        "Vite",
+        "GSAP ScrollTrigger",
+        "Playwright",
+        "GitHub Pages",
+      ],
+      "Help visitors browse cake designs, find ideas for an occasion and tell the bakery what they would like to order.",
+      "Built a single-page site with an expandable photo gallery, a keyboard-accessible lightbox and an enquiry form that prefills a WhatsApp message from the visitor’s selections.",
+      "Visitors can browse the site and prepare an enquiry on desktop or mobile. They review and send the message in WhatsApp; the site does not take payments or confirm orders.",
+      [
+        part(
+          "Gallery and motion",
+          "The gallery showcases celebration cakes and distinguishes bakery photographs from concept artwork. The lightbox supports keyboard navigation, and scroll animations respect the visitor’s reduced-motion preference.",
+        ),
+        part(
+          "WhatsApp enquiry flow",
+          "Occasion links preselect the relevant form field. The browser turns the form values into a prefilled WhatsApp message that the visitor can review before sending. The static site has no enquiry database or payment backend.",
+        ),
+        part(
+          "Delivery and testing",
+          "GitHub Actions builds the React site with Vite and publishes the static output to GitHub Pages. The repository includes Playwright coverage for the enquiry handoff, responsive imagery, gallery expansion and lightbox controls.",
+        ),
+      ],
+    ),
+    role: "Website developer / frontend implementation",
+    status: "Live website · GitHub Pages",
+    link: "https://frankd-ux.github.io/skycakes/",
+    evidence:
+      "Source and test coverage reviewed on 14 December 2026. The public deployment loaded in desktop and mobile Chrome for the gallery captures; no WhatsApp message was sent.",
+    diagramCaption:
+      "GitHub Actions publishes the Vite build to Pages. On the hosted site, visitors use the enquiry form to prepare a message for WhatsApp.",
+  },
 ];
 EVOLUTION_PROJECTS.find((p) => p.id === "sheai-global-academy").link =
   "https://frankd-ux.github.io/sheai-global-academy/";

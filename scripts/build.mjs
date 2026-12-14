@@ -7,7 +7,11 @@ let index = await readFile("index.html", "utf8");
 // Map every browser import to the same content-versioned data modules, including
 // imports from cached app modules and direct project pages.
 const imports = {};
-for (const file of ["portfolio-data.js", "github-pages-data.js"]) {
+for (const file of [
+  "portfolio-data.js",
+  "github-pages-data.js",
+  "evolution-data.js",
+]) {
   const version = createHash("sha256")
     .update(await readFile(file))
     .digest("hex")

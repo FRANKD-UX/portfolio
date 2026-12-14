@@ -135,6 +135,12 @@
     "category": "Computer science foundations and coursework"
   },
   {
+    "repo": "skycakes",
+    "id": "skycakes",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/skycakes/"
+  },
+  {
     "repo": "sorting_algorithms",
     "id": "sorting_algorithms",
     "category": "Computer science foundations and coursework"
