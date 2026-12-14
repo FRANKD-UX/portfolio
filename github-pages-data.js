@@ -188,5 +188,37 @@ export const LIVE_PAGES = [
         "caption": "Deployed website · 390 × 844 · captured 2026-12-08"
       }
     ]
+  },
+  {
+    "id": "spinbaq",
+    "repo": "spinbaq",
+    "name": "SpinbaQ",
+    "description": "Music catalogue and remote production, mixing and mastering services.",
+    "url": "https://frankd-ux.github.io/spinbaq/",
+    "source": "https://github.com/FRANKD-UX/spinbaq",
+    "language": "Next.js / TypeScript / Tailwind CSS",
+    "platform": "GitHub Pages",
+    "verified": true,
+    "checkedAt": "2026-12-14T08:49:48.038Z",
+    "statusLabel": "Website reachable at capture time",
+    "caseId": "spinbaq",
+    "accent": "#302544",
+    "preview": "assets/technical/spinbaq-card.svg",
+    "screenshots": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "height": 900,
+        "path": "assets/previews/screenshots/spinbaq-desktop.jpg",
+        "caption": "Deployed website · 1440 × 900 · captured 2026-12-14"
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "height": 844,
+        "path": "assets/previews/screenshots/spinbaq-mobile.jpg",
+        "caption": "Deployed website · 390 × 844 · captured 2026-12-14"
+      }
+    ]
   }
 ];

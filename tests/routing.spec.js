@@ -64,24 +64,28 @@ test("every study renders with evidence and loaded diagrams", async ({
   expect(errors).toEqual([]);
   expect(failed).toEqual([]);
 });
-test("gallery includes six desktop and mobile previews", async ({ page }) => {
+test("gallery includes desktop and mobile previews for each website", async ({
+  page,
+}) => {
   await page.goto("/?view=apps");
-  await expect(page.locator(".device-row")).toHaveCount(6);
-  for (const id of [
+  const siteIds = [
     "sheai-global-academy",
     "botha-copo-attorneys",
     "nomanova",
     "ubuntu-quest",
     "fatu-ed",
     "maximo-security",
-  ]) {
+    "spinbaq",
+  ];
+  await expect(page.locator(".device-row")).toHaveCount(siteIds.length);
+  for (const id of siteIds) {
     await page.locator(`[data-live="${id}"]`).click();
     await expect(page.locator(".website-screenshots img")).toHaveCount(2);
     await page
       .locator(".website-screenshots img")
       .evaluateAll((imgs) => Promise.all(imgs.map((i) => i.decode())));
     await page.goBack();
-    await expect(page.locator(".device-row")).toHaveCount(6);
+    await expect(page.locator(".device-row")).toHaveCount(siteIds.length);
   }
 });
 test("archive searches include coursework and retain investigations", async ({

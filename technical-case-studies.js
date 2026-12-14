@@ -361,7 +361,16 @@ const publicStudies = {
    evidence:'Repository inspected at github.com/FRANKD-UX/botha-copo-attorneys; contains React/TypeScript source, GitHub Actions workflow and README with firm details. Live site served from frankd-ux.github.io/botha-copo-attorneys/. No remote functional acceptance was performed.',
    status:'Implemented static SPA \u00b7 GitHub Pages deployment',
    diagramCaption:'React SPA to GitHub Pages via GitHub Actions. No backend or case management system is asserted.'
-  }
+  },
+ spinbaq: {
+   summary:'A responsive music catalogue and service website for audio production, mixing and mastering.',
+   contribution:'I built the Next.js frontend, including dedicated service pages, a music catalogue and a project form with service and package preselection.',
+   architecture:'Next.js App Router and typed content drive the catalogue and service pages. GitHub Actions builds the static export and publishes it to GitHub Pages.',
+   challenge:'Visitors can browse the catalogue before activating Spotify embeds. The enquiry form validates input and stores drafts locally in the visitor’s browser.',
+   evidence:'The public GitHub repository documents the routes, local draft behavior and Pages workflow. The deployed homepage was verified and captured at desktop and mobile sizes.',
+   status:'Implemented frontend and public GitHub Pages preview.',
+   diagramCaption:'The Next.js site exports static pages through GitHub Actions. The browser manages enquiry drafts and optional Spotify embeds.'
+ }
 };
 for (const [id, p] of Object.entries(publicStudies)) {
  TECHNICAL_CASES[id] = {

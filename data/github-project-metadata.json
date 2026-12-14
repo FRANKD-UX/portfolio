@@ -292,5 +292,21 @@
       "reachable": true,
       "lastSuccessfulAt": "2026-12-08T17:45:06.864Z"
     }
+  },
+  {
+    "repo": "spinbaq",
+    "id": "spinbaq",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/spinbaq/",
+    "source": "https://github.com/FRANKD-UX/spinbaq",
+    "revision": "3f9e077841fbaab39f4995895780f26ed98f410e",
+    "checkedAt": "2026-12-14T08:49:48.038Z",
+    "visibility": "public",
+    "deployment": {
+      "url": "https://frankd-ux.github.io/spinbaq/",
+      "checkedAt": "2026-12-14T08:49:48.038Z",
+      "reachable": true,
+      "lastSuccessfulAt": "2026-12-14T08:49:48.038Z"
+    }
   }
 ]

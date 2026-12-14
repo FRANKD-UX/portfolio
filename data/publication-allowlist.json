@@ -144,5 +144,11 @@
     "id": "ubuntu-quest",
     "category": "Websites and digital experiences",
     "deploymentURL": "https://frankd-ux.github.io/Ubuntu-Quest/"
+  },
+  {
+    "repo": "spinbaq",
+    "id": "spinbaq",
+    "category": "Websites and digital experiences",
+    "deploymentURL": "https://frankd-ux.github.io/spinbaq/"
   }
 ]
